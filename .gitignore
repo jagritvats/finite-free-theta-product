@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.aux
+*.log
+*.bbl
+*.blg
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+.DS_Store

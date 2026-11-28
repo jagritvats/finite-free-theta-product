@@ -1,0 +1,24 @@
+{
+  "title": "The Quantum theta-Product in Finite Free Probability: Two-Column Schur Collapse, Jacobi Christoffel-Darboux Kernels, Anticommutator Real-Root Annihilation, and Uniqueness of the Lie Bracket",
+  "upload_type": "software",
+  "description": "Self-contained verification suite and LaTeX manuscript studying the U(1)-interpolated Hermitian bilinear quantum product M_theta(A, B; U) = cos(theta){A, UBU*} + sin(theta) i[A, UBU*] in finite free probability across O(d), U(d), and Sp(d). Certifies Universal Two-Column Schur Collapse and rank-1 commutator collapse, the sharp d=2 Dyson trichotomy cos^2(theta) <= beta/(beta+1), the exact Jacobi Christoffel-Darboux kernel identity for quantum involutions, complete real-root annihilation of the balanced finite free anticommutator, asymptotic uniqueness of the Lie bracket, Krawczyk and global positivity certification of the hard-edge Bessel constant u_* = 1.33693515729339750442358735151..., 50-digit interval certification of 90/90 quantized revival angles, and strict Dyson-index monotonicity at d=4 via SymPy and outward-rounded mpmath.iv (certify_first_principles.py).",
+  "creators": [
+    {
+      "name": "Vats, Jagrit",
+      "affiliation": "Independent Researcher, Bengaluru, India",
+      "orcid": "https://orcid.org/0009-0007-6256-031X"
+    }
+  ],
+  "keywords": [
+    "finite free probability",
+    "Weingarten calculus",
+    "Schur polynomials",
+    "Christoffel-Darboux kernel",
+    "Bessel kernel",
+    "real-rooted polynomials",
+    "interval arithmetic"
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "version": "1.0.0"
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this verification suite or cite these theorems, please cite this work using the metadata below."
+title: "The Quantum theta-Product in Finite Free Probability: Two-Column Schur Collapse, Jacobi Christoffel-Darboux Kernels, Anticommutator Real-Root Annihilation, and Uniqueness of the Lie Bracket"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: MIT
+authors:
+  - family-names: "Vats"
+    given-names: "Jagrit"
+    email: "jagritvats6@gmail.com"
+    affiliation: "Independent Researcher, Bengaluru, India"
+    orcid: "https://orcid.org/0009-0007-6256-031X"
+keywords:
+  - finite free probability
+  - quantum theta-product
+  - Weingarten calculus
+  - Schur polynomials
+  - Christoffel-Darboux kernel
+  - Jacobi polynomials
+  - Bessel kernel
+  - real-rooted polynomials
+  - interval arithmetic
+repository-code: "https://github.com/jagritvats/quantum-theta-free-probability"
+url: "https://github.com/jagritvats/quantum-theta-free-probability"

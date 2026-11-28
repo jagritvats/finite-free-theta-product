@@ -1,0 +1,21 @@
+name: Verify Quantum theta-Product Exact & Interval Suite
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify-exact-suite:
+    name: SymPy Exact Algebra & 50-Digit mpmath.iv Certification
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run certify_first_principles.py
+        run: python -B -W error certify_first_principles.py
