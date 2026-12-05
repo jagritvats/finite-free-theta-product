@@ -1,7 +1,8 @@
 # Interpolating the Finite Free Anticommutator and Commutator
 
 **Author:** Jagrit Vats (Independent Researcher, Bengaluru, India · [ORCID 0009-0007-6256-031X](https://orcid.org/0009-0007-6256-031X) · [github.com/jagritvats](https://github.com/jagritvats))  
-**Repository:** [github.com/jagritvats/finite-free-theta-product](https://github.com/jagritvats/finite-free-theta-product)
+**Repository:** [github.com/jagritvats/finite-free-theta-product](https://github.com/jagritvats/finite-free-theta-product)  
+**Archive:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24868742.svg)](https://doi.org/10.5281/zenodo.24868742) (v1.1.0)
 
 This repository contains the verification script and LaTeX manuscript accompanying *"Interpolating the Finite Free Anticommutator and Commutator: A Jacobi Christoffel–Darboux Formula and Failure of Real-Rootedness Away from the Commutator."*
 
