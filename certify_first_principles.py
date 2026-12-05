@@ -3,10 +3,14 @@
 Zero-Float Exact Symbolic & Interval-Arithmetic Certification Suite
 for GC6-FIRST-PRINCIPLES:
 
-  "The Quantum theta-Product in Finite Free Probability:
-   Two-Column Schur Collapse, Jacobi Christoffel-Darboux Kernels,
-   Complete Real-Root Annihilation of the Anticommutator,
-   Hard-Edge Bessel Criticality, and Uniqueness of the Lie Bracket"
+  "Interpolating the Finite Free Anticommutator and Commutator:
+   A Jacobi Christoffel-Darboux Formula and Failure of
+   Real-Rootedness Away from the Commutator"
+
+Check numbering follows the paper: Check 1 = Lemma 2.1 / Theorem 2.2,
+Check 2 = Theorem 3.1, Check 3 = Theorem 4.1, Check 4 = Corollary 4.2,
+Check 5 = Theorem 5.1, Check 6 = Theorem 6.1 / Proposition 6.4 / Remark 6.6,
+Check 7 = Proposition 6.7.
 
 All mathematical proofs use strictly exact sympy/Fraction algebra or
 outward-rounded interval arithmetic (mpmath.iv). The sole floating-point
@@ -171,11 +175,11 @@ def jacobi_CD_monic(r: int, alpha: int, beta: int, x_sym, t_sym):
 
 
 # ---------------------------------------------------------------------------
-# CHECK 1: Theorem 1 — Rank-2 Immanant Vanishing, Two-Column Schur Collapse,
-#          and Symbolic Rank-1 Commutator Collapse for k = 2, 4
+# CHECK 1: Lemma 2.1 and Theorem 2.2 — Rank-2 Immanant Vanishing, Two-Column
+#          Schur Reduction, and Symbolic Rank-1 Commutator Factorization for k = 2, 4
 # ---------------------------------------------------------------------------
 def check_theorem_1():
-    banner("CHECK 1: Theorem 1 (Two-Column Schur Collapse & Rank-1 Commutator Collapse)")
+    banner("CHECK 1: Lemma 2.1 & Theorem 2.2 (Two-Column Schur Reduction & Rank-1 Commutator Factorization)")
     c, cb = sp.symbols("c cb")
 
     # 1A. Verify exact vanishing of ALL immanants with l(mu) > 2 on rank-2 matrix H_theta for k=3, 4
@@ -294,11 +298,11 @@ def check_theorem_1():
 
 
 # ---------------------------------------------------------------------------
-# CHECK 2: Theorem 2 — Exact d=2 Sharp Trichotomy across beta in {1, 2, 4}
+# CHECK 2: Theorem 3.1 — Exact d=2 Sharp Thresholds across beta in {1, 2, 4}
 #          including exact 4x4 Clifford verification of Sp(2) Kramers square
 # ---------------------------------------------------------------------------
 def check_theorem_2():
-    banner("CHECK 2: Theorem 2 (Exact d=2 Sharp Trichotomy for O(2), U(2), Sp(2))")
+    banner("CHECK 2: Theorem 3.1 (Sharp Thresholds at d=2 for O(2), U(2), Sp(2))")
     a1, a2, b1, b2, t, beta = sp.symbols("a1 a2 b1 b2 t beta", real=True)
     x = sp.Symbol("x")
 
@@ -371,10 +375,10 @@ def check_theorem_2():
 
 
 # ---------------------------------------------------------------------------
-# CHECK 3: Theorem 3 — Exact Jacobi Christoffel-Darboux Identity vs Weingarten
+# CHECK 3: Theorem 4.1 — Exact Jacobi Christoffel-Darboux Identity vs Weingarten
 # ---------------------------------------------------------------------------
 def check_theorem_3():
-    banner("CHECK 3: Theorem 3 (Exact Jacobi Christoffel-Darboux Formula vs Weingarten)")
+    banner("CHECK 3: Theorem 4.1 (Exact Jacobi Christoffel-Darboux Formula vs Weingarten)")
     t = sp.Symbol("t", real=True)
     x = sp.Symbol("x")
     test_cases = [
@@ -405,10 +409,10 @@ def check_theorem_3():
 
 
 # ---------------------------------------------------------------------------
-# CHECK 4: Corollary 4 — Complete Real-Root Annihilation of Anticommutator
+# CHECK 4: Corollary 4.2 — The Balanced Anticommutator Has No Real Roots
 # ---------------------------------------------------------------------------
 def check_theorem_4():
-    banner("CHECK 4: Corollary 4 (Complete Real-Root Annihilation of Anticommutator)")
+    banner("CHECK 4: Corollary 4.2 (The Balanced Anticommutator Has No Real Roots)")
     x = sp.Symbol("x", real=True)
 
     for n in range(1, 13):
@@ -432,11 +436,11 @@ def check_theorem_4():
 
 
 # ---------------------------------------------------------------------------
-# CHECK 5: Theorem 5 — Exact Constant Term, Bessel Scaling, & Zero-Gap
-#          Asymptotic Uniqueness of the Lie Bracket
+# CHECK 5: Theorem 5.1 — Exact Constant Term, Bessel Scaling, & Failure of
+#          Real-Rootedness for theta != pi/2
 # ---------------------------------------------------------------------------
 def check_theorem_5():
-    banner("CHECK 5: Theorem 5 (Asymptotic Uniqueness of the Lie Bracket)")
+    banner("CHECK 5: Theorem 5.1 (Only theta = pi/2 Can Be Real-Rooted in All Dimensions)")
     x, t, s = sp.symbols("x t s", real=True)
 
     for n in range(1, 7):
@@ -487,12 +491,12 @@ def check_theorem_5():
 
 
 # ---------------------------------------------------------------------------
-# CHECK 6: Theorem 6 & Prop 6.3 — Global Positivity & Krawczyk Certification
-#          of Hard-Edge Bessel Constant u_*, Corrected Darboux K_100 Check,
-#          and Quantized Revival Certification
+# CHECK 6: Theorem 6.1, Prop 6.4 & Remark 6.6 — Global Positivity & Krawczyk
+#          Certification of Hard-Edge Bessel Constant u_*, Darboux K_100 Check
+#          (Prop 6.4), and Real Roots at theta_m (Conjecture 6.5, first part)
 # ---------------------------------------------------------------------------
 def check_theorem_6():
-    banner("CHECK 6: Theorem 6 & Prop 6.3 (Global u_*, Darboux K_100, & Quantized Revival)")
+    banner("CHECK 6: Theorem 6.1, Prop 6.4 & Remark 6.6 (Global u_*, Darboux K_100, & Real Roots at theta_m)")
     mp.mp.dps = 50
     mp.iv.dps = 50
 
@@ -702,8 +706,8 @@ def check_theorem_6():
         f"(max rel_err={float(max_rel)*100:.3f}%)."
     )
 
-    # 6D. Rigorous interval-arithmetic certification of Quantized Revival at theta_m = m*pi/(2n+2)
-    #     for ALL n=1..12 and ALL m=1..n+1 (90 quantized angles total)!
+    # 6D. Interval-arithmetic check of real roots at theta_m = m*pi/(2n+2) (Conjecture 6.5,
+    #     first assertion; Remark 6.6) for all n=1..12 and all m=1..n+1 (90 angles total).
     def CD_iv(n: int, psi_iv, th_iv):
         u_iv = mp.iv.cos(psi_iv - th_iv)
         v_iv = mp.iv.cos(psi_iv + th_iv)
@@ -743,20 +747,20 @@ def check_theorem_6():
                     elif val < 0:
                         signs.append(-1)
                 sc = sum(1 for i in range(len(signs) - 1) if signs[i] * signs[i + 1] < 0)
-            assert sc == n, f"Quantized revival certification failed at n={n}, m={m}: sc={sc}/{n}"
+            assert sc == n, f"Real-root check at theta_m failed at n={n}, m={m}: sc={sc}/{n}"
             total_angles += 1
     print(
-        f"  [PASS] Rigorous 50-digit mpmath.iv IVT certifies 100% real-rootedness at ALL "
-        f"{total_angles}/{total_angles} quantized revival angles theta_m = m*pi/(2n+2) for n=1..12 (d=2..24)."
+        f"  [PASS] 50-digit mpmath.iv IVT certifies real-rootedness at all "
+        f"{total_angles}/{total_angles} angles theta_m = m*pi/(2n+2) for n=1..12 (d=2..24) (Remark 6.6)."
     )
 
 
 # ---------------------------------------------------------------------------
-# CHECK 7: Proposition 6.5 — Exact Dyson-Index beta in {1, 2, 4} Monotonicity
+# CHECK 7: Proposition 6.7 — Exact Dyson-Index beta in {1, 2, 4} Monotonicity
 #          for Balanced Involutions at d = 4 (including full quartic criteria)
 # ---------------------------------------------------------------------------
 def check_dyson_beta_d4():
-    banner("CHECK 7: Proposition 6.5 (Exact Dyson-Index beta in {1, 2, 4} Monotonicity at d=4)")
+    banner("CHECK 7: Proposition 6.7 (Balanced Involutions at d=4: Monotonicity in beta in {1, 2, 4})")
     x, t, c1, c2, p1, p2 = sp.symbols("x t c1 c2 p1 p2", real=True)
     poly_2 = (x**2 - 4 * c1 * t * x + 4 * (c1**2 + t**2 - 1)) * (
         x**2 - 4 * c2 * t * x + 4 * (c2**2 + t**2 - 1)

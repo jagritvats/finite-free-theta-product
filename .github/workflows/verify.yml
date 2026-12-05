@@ -1,4 +1,4 @@
-name: Verify Quantum theta-Product Exact & Interval Suite
+name: Verify finite free theta-product checks
 
 on:
   push:

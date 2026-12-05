@@ -24,35 +24,36 @@
 \newcommand{\sgn}{\mathrm{sgn}}
 \newcommand{\tr}{\mathrm{tr}}
 
-\title[The Quantum $\theta$-Product in Finite Free Probability]{The Quantum $\theta$-Product in Finite Free Probability:\\
-Two-Column Schur Collapse, Jacobi Christoffel--Darboux Kernels,\\
-Anticommutator Real-Root Annihilation, and Uniqueness of the Lie Bracket}
+\title[Interpolating the finite free anticommutator and commutator]{Interpolating the Finite Free Anticommutator and Commutator:\\
+A Jacobi Christoffel--Darboux Formula and Failure of\\
+Real-Rootedness Away from the Commutator}
 
 \author{Jagrit Vats}
 \address{Independent Researcher, Bengaluru, India}
 \email{jagritvats6@gmail.com}
-\urladdr{https://github.com/jagritvats/quantum-theta-free-probability}
-\date{November 28, 2026}
+\urladdr{https://github.com/jagritvats/finite-free-theta-product}
+\date{\today}
 
 \begin{document}
 
 \begin{abstract}
-For deterministic $d\times d$ Hermitian matrices $A, B \in \mathcal{H}_d^{(G)}$ and a Haar-random symmetry $U \in G(d)$ ($G \in \{O, U, Sp\}$, Dyson index $\beta \in \{1,2,4\}$), we introduce the $U(1)$-interpolated Hermitian bilinear quantum product
+For deterministic $d\times d$ Hermitian matrices $A, B \in \mathcal{H}_d^{(G)}$ and a Haar-distributed $U \in G(d)$ ($G \in \{O, U, Sp\}$, Dyson index $\beta \in \{1,2,4\}$), we study the $\theta$-rotated product
 \[
   M_\theta(A,B;U) := e^{i\theta} A U B U^* + e^{-i\theta} U B U^* A = \cos\theta\,\{A, U B U^*\} + \sin\theta\, i[A, U B U^*], \qquad \theta \in [0,\pi),
 \]
-and study its expected characteristic polynomial $P^{(G)}_{d,\theta}(A,B;x)$ (defined for $G=Sp$ as the expected reduced degree-$d$ characteristic polynomial on Kramers-invariant regimes), continuously interpolating between the finite free anticommutator ($\theta=0$) and the finite free commutator ($\theta=\pi/2$). First, via unitary Weingarten calculus and Kostka-number vanishing of rank-$2$ immanants, we prove a \emph{Universal Two-Column Schur Collapse}: for all $d,k,\theta$, $\E_{U\in U(d)}[e_k(M_\theta)]$ reduces to a symmetric bilinear form purely in the $\lfloor k/2\rfloor+1$ two-column Schur polynomials $s_{(2^r,1^{k-2r})}$, with coefficients that are real polynomials in $\cos\theta$ of parity $k \bmod 2$ collapsing to rank~$1$ at $\theta=\pi/2$. Second, for $d=2$ we establish the exact sharp trichotomy $\cos^2\theta \le \beta/(\beta+1)$ across $O(2), U(2), Sp(2)$, demonstrating failure of the anticommutator and breakdown of $O(d)/U(d)/Sp(d)$ universality already at $d=2$, while observing that $M_\theta$ breaks quaternionic Kramers degeneracy for general $A, B \in \mathcal{H}_d(\Hq)$ when $d \ge 3$ and $\theta \notin \{0,\pi\}$. Third, for general quantum involutions $A = I_p \oplus (-I_{d-p})$ and $B = I_q \oplus (-I_{d-q})$, Halmos's CS decomposition and the two-point Heine identity express $P^{(U)}_{d,\theta}(A,B;x)$ identically as the monic Jacobi Christoffel--Darboux kernel evaluated at Joukowsky-rotated spectral coordinates $\alpha_\pm(2\cos\psi,\theta) = \cos(\psi \mp \theta)$. At $\theta=0$, the kernel collapses onto its strictly positive diagonal sum of squares, proving \emph{complete real-root annihilation}: for every even $d=2n\ge 2$, the balanced finite free anticommutator has \emph{zero} real roots, in sharp contrast with the real-supported asymptotic free anticommutator. Fourth, combining the exact constant-term law $P^{(U)}_{2n,\theta}(0) \propto P_n(\sin\theta)P_{n+1}(\sin\theta)/\sin\theta$ with Darboux--Stieltjes asymptotics (including the exact second-order tie-breaker $-\cot\alpha/(4\pi m^2) < 0$ at $\alpha=\pi/(4r+2)$), we prove unconditionally that $\bigcap_{d\ge 2}\Theta_d^{(U)} \subseteq \{\pi/2\}$: the Lie bracket is the \emph{unique} phase capable of preserving real-rootedness across all dimensions. Finally, we prove global positivity below and uniquely certify the universal hard-edge Bessel-kernel constant $u_* = 1.33693515729339750442358735151\ldots$ giving $\limsup_{n\to\infty}(n+1)\theta_{\mathrm{zero}}(n) \le u_*$, derive the corrected bulk Darboux sine-kernel cancellation underlying quantized real-root revival at $\theta_m = m\pi/(2n+2)$ (certified for $1\le n\le 12$), and prove strict Dyson-index monotonicity of the $d=4$ balanced-involution thresholds across $O(4), U(4), Sp(4)$.
+and its expected characteristic polynomial $P^{(G)}_{d,\theta}(A,B;x)$ (defined for $G=Sp$ as the expected reduced degree-$d$ characteristic polynomial on Kramers-invariant regimes), which interpolates between the finite free anticommutator ($\theta=0$) and the finite free commutator ($\theta=\pi/2$) studied by Campbell and by Campbell, Morales and Perales. (1)~Applying Campbell's Weingarten--immanant reduction to the whole family, we show that for $G=U(d)$ the expected coefficient $\E_{U}[e_k(M_\theta)]$ is a symmetric bilinear form in the two-column Schur polynomials $s_{(2^r,1^{k-2r})}$ of $A$ and of $B$, with coefficients that are polynomials in $\cos\theta$ of parity $k \bmod 2$; at $\theta=\pi/2$ the coefficient matrix has rank~$1$, recovering Campbell's factorisation. (2)~For $d=2$, $P^{(G)}_{2,\theta}(A,B;x)$ is real-rooted for all $A,B$ if and only if $\cos^2\theta \le \beta/(\beta+1)$; in particular the finite free anticommutator does not preserve real-rootedness, and the answer depends on the symmetry class. (3)~For involutions $A = I_p \oplus (-I_{d-p})$, $B = I_q \oplus (-I_{d-q})$ and $G=U(d)$, the CS decomposition and a Heine-type identity express $P^{(U)}_{d,\theta}(A,B;x)$, for every $d,p,q,\theta$, as a Jacobi Christoffel--Darboux kernel evaluated at the rotated arguments $\cos(\psi\mp\theta)$, $x=2\cos\psi$. At $\theta=\pi/2$ and even $d$ this is an alternative form of a formula of Campbell--Morales--Perales; at $\theta=0$ it shows that the balanced anticommutator has no real roots for every even $d$. (4)~From the value at $x=0$, which is proportional to $P_n(\sin\theta)P_{n+1}(\sin\theta)/\sin\theta$, and Stieltjes asymptotics of Legendre polynomials, we show that every $\theta\neq\pi/2$ fails real-rootedness in infinitely many even dimensions, i.e.\ $\bigcap_{d\ge 2}\Theta_d^{(U)} \subseteq \{\pi/2\}$; whether $\pi/2$ belongs to every $\Theta_d^{(U)}$ is Conjecture~5.3 of Campbell--Morales--Perales. (5)~In the hard-edge scaling $\theta = u/(n+1)$ we prove $\limsup_{n\to\infty}(n+1)\theta_{\mathrm{zero}}(n) \le u_*$, where $\theta_{\mathrm{zero}}(n)$ is the supremum of the phases at which the balanced polynomial has no real roots and $u_* = 1.336935157293397504\ldots$ is the positivity threshold of an explicit Bessel kernel; the value of $u_*$ and the positivity of the kernel below it rest on a computer-assisted interval-arithmetic proof (Krawczyk operator and adaptive bisection) supplied with the paper. We also give bulk asymptotics of the kernel, record interval-arithmetic checks of real-rootedness at $\theta_m = m\pi/(2n+2)$ for $1\le n\le 12$, and compute the $d=4$ balanced-involution thresholds for $O(4), U(4), Sp(4)$, whose values of $\cos^2\theta$ increase strictly with $\beta$.
 \end{abstract}
 
 \maketitle
 
 \section{Introduction}
-Finite free probability, initiated by Marcus, Spielman, and Srivastava~\cite{MSS2022}, studies expected characteristic polynomials of randomly rotated matrices $\E_{U\in G(d)}\det(xI_d - F(A, UBU^*))$. For additive ($A + UBU^*$) and multiplicative ($AUBU^*$) convolutions, two remarkable properties hold: (i) universality across the orthogonal, unitary, and symplectic groups $G \in \{O(d), U(d), Sp(d)\}$, and (ii) preservation of real-rootedness. In the $d\to\infty$ free probability limit, commutators and anticommutators of freely independent self-adjoint operators were analyzed by Nica and Speicher~\cite{NicaSpeicher1998} and Vasilchuk~\cite{Vasilchuk2003}. Recently, Campbell~\cite{Campbell2022} and Campbell--Morales--Perales~\cite{CMP2025} initiated the study of the finite-$d$ \emph{finite free commutator} $i[A, UBU^*]$, leaving preservation of real-rootedness as an open conjecture (\cite[Conjecture~5.3]{CMP2025}).
+Finite free probability, initiated by Marcus, Spielman, and Srivastava~\cite{MSS2022}, studies expected characteristic polynomials of randomly rotated matrices $\E_{U\in G(d)}\det(xI_d - F(A, UBU^*))$. For the additive ($A + UBU^*$) and multiplicative ($AUBU^*$) convolutions two properties hold: (i) the expected characteristic polynomial is unchanged if the Haar unitary group is replaced by the orthogonal group (or the signed permutation matrices)~\cite[\S1.2]{MSS2022}, and (ii) real-rootedness is preserved (for the multiplicative convolution, when one of the two polynomials has only nonnegative roots). In the $d\to\infty$ free probability limit, commutators and anticommutators of freely independent self-adjoint operators were analyzed by Nica and Speicher~\cite{NicaSpeicher1998} and Vasilchuk~\cite{Vasilchuk2003}. Recently, Campbell~\cite{Campbell2022} and Campbell--Morales--Perales~\cite{CMP2025} initiated the study of the finite-$d$ \emph{finite free commutator} $i[A, UBU^*]$, leaving preservation of real-rootedness as an open conjecture (\cite[Conjecture~5.3]{CMP2025}).
 
-From first principles of quantum mechanics, the Lie bracket $i[A, UBU^*]$ and the Jordan product (anticommutator) $\{A, UBU^*\}$ are the imaginary and real projections of a single canonical $U(1)$ family of Hermitian operators:
+The commutator $i[A, UBU^*]$ and the anticommutator $\{A, UBU^*\}$ are the two components of the following one-parameter family of Hermitian matrices, which we call the \emph{$\theta$-rotated product}:
 \begin{equation}\label{eq:Mtheta}
-  M_\theta(A,B;U) := e^{i\theta} A U B U^* + e^{-i\theta} U B U^* A = \cos\theta\,\{A, U B U^*\} + \sin\theta\, i[A, U B U^*], \qquad \theta \in [0,\pi).
+  M_\theta(A,B;U) := e^{i\theta} A U B U^* + e^{-i\theta} U B U^* A = \cos\theta\,\{A, U B U^*\} + \sin\theta\, i[A, U B U^*],
 \end{equation}
+where $\theta \in [0,\pi)$.
 To treat all three classical symmetry classes uniformly (Dyson indices $\beta = 1, 2, 4$), we set
 \begin{align*}
   \mathcal{H}_d^{(O)} &:= \mathrm{Sym}_d(\R), \qquad
@@ -64,7 +65,7 @@ where $J := I_d \otimes \bigl(\begin{smallmatrix} 0 & -1 \\ 1 & 0 \end{smallmatr
   P^{(G)}_{d,\theta}(A,B;x) := \E_{U\in G(d)} \det\!\bigl(x I_d - M_\theta(A,B;U)\bigr).
 \end{equation}
 
-\begin{remark}[Breakdown of Quaternionic Kramers Degeneracy for $d\ge 3$]\label{rem:kramers}
+\begin{remark}[The symplectic case and Kramers degeneracy]\label{rem:kramers}
 For $A, B \in \mathcal{H}_d(\Hq) \subset \mathcal{H}_{2d}(\C)$ and $U \in Sp(d)$, the complex phase $e^{i\theta}$ does not commute with the antilinear quaternionic structure $X \mapsto J\overline{X}J^{-1}$:
 \[
   J\,\overline{M_\theta(A,B;U)}\,J^{-1} = e^{-i\theta} A U B U^* + e^{i\theta} U B U^* A = M_{-\theta}(A,B;U).
@@ -76,13 +77,23 @@ Consequently, for $\theta \notin \{0,\pi\}$, $M_\theta(A,B;U)$ remains Hermitian
 taking the unique monic degree-$d$ square root for each $U \in Sp(d)$.
 \end{remark}
 
-For $G \in \{O, U\}$ (and for $G = Sp$ at $d = 2$), define the universal real-rootedness phase set
+For $G \in \{O, U\}$ (and for $G = Sp$ at $d = 2$), define the real-rootedness phase set
 \begin{equation}\label{eq:Theta}
   \Theta_d^{(G)} := \bigl\{\theta \in [0,\pi) : P^{(G)}_{d,\theta}(A,B;x) \text{ has only real roots for all } A,B \in \mathcal{H}_d^{(G)}\bigr\}.
 \end{equation}
-In this paper we uncover an unexpected algebraic and analytic rigidity: while the commutator ($\theta=\pi/2$) lies at a singular rank-$1$ point of the unitary Weingarten expansion, \emph{every} other phase $\theta \neq \pi/2$ suffers a catastrophic breakdown of real-rootedness---culminating in \emph{total real-root annihilation} at the anticommutator ($\theta=0$) and an exact hard-edge Bessel-kernel phase transition.
+\subsection*{Summary of results}
+The commutator ($\theta=\pi/2$) is the point at which the coefficient matrices of the unitary Weingarten expansion have rank~$1$ (Theorem~\ref{thm:schur}). For every other phase, real-rootedness fails: for $d=2$ the set $\Theta_2^{(G)}$ is an explicit interval around $\pi/2$ (Theorem~\ref{thm:d2}); for balanced involutions the anticommutator ($\theta=0$) has no real roots in any even dimension (Corollary~\ref{cor:annihilation}); and every $\theta\neq\pi/2$ fails in infinitely many even dimensions (Theorem~\ref{thm:uniqueness}). For balanced involutions we also locate, to leading order, the phase at which real roots first appear under the hard-edge scaling $\theta=u/(n+1)$ (Theorem~\ref{thm:bessel}, computer-assisted), and compute the $d=4$ thresholds for the three symmetry classes (Proposition~\ref{prop:dyson4}).
 
-\section{Universal Two-Column Schur Collapse}
+\subsection*{Relation to prior work}
+The case $\theta=\pi/2$ of $M_\theta$ is the finite free commutator. Campbell~\cite[Theorem~1.5]{Campbell2022} computed $\E_{U\in U(d)}[e_k(i[A,UBU^*])]$ for normal $A,B$: the odd coefficients vanish, and the even ones factor as a product of a quadratic expression in the $e_j(A)$ and the same expression in the $e_j(B)$. His proof combines Weingarten calculus with the Goulden--Jackson formula for immanants of a rank-two matrix~\cite{GouldenJackson1992}, and he notes that the corresponding immanants for the anticommutator are less tractable~\cite[Remark~3.6 and \S4]{Campbell2022}. Campbell, Morales and Perales~\cite{CMP2025} restate this result as an operation on even hypergeometric polynomials~\cite[Theorem~5.2 and Proposition~5.4]{CMP2025}, conjecture that it preserves real-rootedness~\cite[Conjecture~5.3]{CMP2025}, prove real-rootedness under an additional factorisation hypothesis~\cite[Theorem~5.6]{CMP2025}, and compute many examples. In particular,~\cite[Example~5.13]{CMP2025} computes, for $d=2m$, the commutator of two projections with characteristic polynomials $x^{2m-r}(x-1)^r$ and $x^{2m-s}(x-1)^s$ as an explicit even hypergeometric polynomial; since $i[2P-I,\,U(2Q-I)U^*] = 4\,i[P,UQU^*]$, this is also the commutator of two involutions, up to a dilation. For the balanced case $r=s=m$ they show that this polynomial is real-rooted~\cite[Remark~5.12 and Example~5.13]{CMP2025}. Both papers use the unitary group only and do not consider $\theta\neq\pi/2$.
+
+Relative to this work, what is new here is the following.
+(a)~Theorem~\ref{thm:schur} applies Campbell's Weingarten--immanant reduction to the whole family $M_\theta$. It gives the \emph{structure} of $\E_U[e_k(M_\theta)]$ (a symmetric bilinear form in two-column Schur polynomials, polynomial in $\cos\theta$), but not explicit coefficients for $\theta\neq\pi/2$; at $\theta=\pi/2$ it recovers the rank-one factorisation of~\cite{Campbell2022}.
+(b)~Theorem~\ref{thm:d2} treats $O(2)$, $U(2)$ and $Sp(2)$ at $d=2$.
+(c)~Theorem~\ref{thm:jacobi-cd} gives the expected characteristic polynomial of $M_\theta$ for two involutions for every $\theta$, every $d$ (odd $d$ included) and every $p,q$, as a Jacobi Christoffel--Darboux kernel at rotated arguments. At $\theta=\pi/2$ and even $d$ it describes the same polynomial as~\cite[Example~5.13]{CMP2025}, in a different form; in particular, real-rootedness of the balanced commutator (the last assertion of Corollary~\ref{cor:annihilation}) is already contained in~\cite{CMP2025}, and what Corollary~\ref{cor:annihilation} adds at $\theta=\pi/2$ is the Legendre form $\pi_n(s)\pi_{n+1}(s)/s$, which identifies the roots explicitly.
+(d)~The statements for $\theta\neq\pi/2$, namely the absence of real roots at $\theta=0$ (Corollary~\ref{cor:annihilation}), the failure of real-rootedness in infinitely many dimensions (Theorem~\ref{thm:uniqueness}), the hard-edge analysis (Theorem~\ref{thm:bessel}) and the $d=4$ thresholds (Proposition~\ref{prop:dyson4}), have no counterpart in~\cite{Campbell2022,CMP2025}. We are not aware of earlier work on the expected characteristic polynomial of the finite-$d$ anticommutator $\{A,UBU^*\}$; for its $d\to\infty$ limit see Vasilchuk~\cite{Vasilchuk2003}.
+
+\section{Two-Column Schur Structure of the Expected Coefficients}
 
 We begin with a classical vanishing property of immanants on low-rank matrices (see e.g.\ Merris~\cite{Merris1997} and Goulden--Jackson~\cite{GouldenJackson1992}), proved briefly for completeness.
 
@@ -98,7 +109,7 @@ Write $X = \sum_{s=1}^m u^{(s)}(v^{(s)})^T$. Expanding the product yields
 Fix $f:[k]\to[m]$ with fiber sizes $c_s = |f^{-1}(s)|$ and Young stabilizer $S_{\mathbf{c}} \cong S_{c_1}\times\cdots\times S_{c_m} \le S_k$. Because $\prod_t v_{\pi(\tau(t))}^{(f(t))} = \prod_{t'} v_{\pi(t')}^{(f(t'))}$ for all $\tau\in S_{\mathbf{c}}$, the inner sum factors through $\sum_{\tau\in S_{\mathbf{c}}}\chi^\mu(\pi\tau) = \tr\bigl(\rho^\mu(\pi)\sum_{\tau\in S_{\mathbf{c}}}\rho^\mu(\tau)\bigr)$. By Frobenius reciprocity and Young's rule, the multiplicity of the trivial representation of $S_{\mathbf{c}}$ in the Specht module $V^\mu$ equals the Kostka number $K_{\mu,\mathbf{c}}$, counting semistandard Young tableaux of shape $\mu$ with entries in $\{1,\dots,m\}$. Since column entries strictly increase, $\ell(\mu)>m$ forces $K_{\mu,\mathbf{c}}=0$, whence $\sum_{\tau\in S_{\mathbf{c}}}\rho^\mu(\tau) = 0$ and $\Imm_\mu(X)=0$.
 \end{proof}
 
-\begin{theorem}[Universal Two-Column Schur Collapse]\label{thm:schur}
+\begin{theorem}[Two-column Schur reduction]\label{thm:schur}
 For all $d\ge 1$, $0\le k\le d$, $\theta\in\R$, and $A,B\in\mathcal{H}_d^{(U)}$,
 \begin{equation}\label{eq:schur-collapse}
   \E_{U\in U(d)}\bigl[e_k(M_\theta(A,B;U))\bigr] = \sum_{r=0}^{\lfloor k/2\rfloor}\sum_{j=0}^{\lfloor k/2\rfloor} C^{(k)}_{r,j}(\theta;d)\, s_{(2^r,1^{k-2r})}(A)\, s_{(2^j,1^{k-2j})}(B),
@@ -111,21 +122,29 @@ By unitary invariance take $A=\operatorname{diag}(a_1,\dots,a_d)$ and $B=\operat
 \[
   \E_U\!\left[\prod_{t=1}^k U_{i_t,p_t}\overline{U_{i_{\pi(t)},p_t}}\right] = \sum_{\sigma,\tau\in S_k} \delta(i_t = i_{\pi(\sigma(t))})\,\delta(p_t=p_{\tau(t)})\,\Wg_{U(d)}(\sigma^{-1}\tau).
 \]
-Distinctness of $i_1,\dots,i_k$ forces $\sigma=\pi^{-1}$, collapsing the sum to $F_B(\pi;d) = \sum_{\tau\in S_k}\Wg_{U(d)}(\pi\tau)p_{\lambda(\tau)}(B)$. Substituting $\Wg_{U(d)}(\rho) = (k!)^{-2}\sum_{\lambda\vdash k} f_\lambda^2\chi^\lambda(\rho)/s_\lambda(1^d)$ and $p_{\lambda(\tau)}(B) = \sum_{\mu\vdash k}\chi^\mu(\tau)s_\mu(B)$, character orthogonality yields $F_B(\pi;d) = \frac{1}{k!}\sum_{\lambda\vdash k}\frac{f_\lambda \chi^\lambda(\pi)}{s_\lambda(1^d)} s_\lambda(B)$. Using $\sgn(\pi)\chi^\lambda(\pi)=\chi^{\lambda'}(\pi)$ gives
+Distinctness of $i_1,\dots,i_k$ forces $\sigma=\pi^{-1}$, collapsing the sum to
+\[
+  F_B(\pi;d) = \sum_{\tau\in S_k}\Wg_{U(d)}(\pi\tau)\,p_{\lambda(\tau)}(B).
+\]
+Substituting $\Wg_{U(d)}(\rho) = (k!)^{-2}\sum_{\lambda\vdash k} f_\lambda^2\chi^\lambda(\rho)/s_\lambda(1^d)$ and $p_{\lambda(\tau)}(B) = \sum_{\mu\vdash k}\chi^\mu(\tau)s_\mu(B)$, character orthogonality yields $F_B(\pi;d) = \frac{1}{k!}\sum_{\lambda\vdash k}\frac{f_\lambda \chi^\lambda(\pi)}{s_\lambda(1^d)} s_\lambda(B)$. Using $\sgn(\pi)\chi^\lambda(\pi)=\chi^{\lambda'}(\pi)$ gives
 \[
   \E_U[e_k(M_\theta)] = \sum_{\lambda\vdash k}\frac{f_\lambda}{k!\,s_\lambda(1^d)}\left(\sum_{|I|=k}\Imm_{\lambda'}\bigl(H_\theta(I)\bigr)\right) s_\lambda(B),
 \]
 where $H_\theta(I) = [c a_u + \bar{c} a_v]_{u,v\in I} = c\,\mathbf{a}_I\mathbf{1}^T + \bar{c}\,\mathbf{1}\mathbf{a}_I^T$ has rank at most~$2$. By Lemma~\ref{lem:rank-imm}, only partitions with $\ell(\lambda')=\lambda_1 \le 2$, i.e., $\lambda=(2^r,1^{k-2r})$, survive, and the Jacobi--Trudi identity gives $s_{(2^r,1^{k-2r})} = e_{k-r}e_r - e_{k-r+1}e_{r-1}$ (with $e_0 = 1$, $e_{-1} = 0$).
 
-For symmetry and reality, observe that $M_\theta(A,B;U) = U M_{-\theta}(B,A;U^*)U^*$ is unitarily equivalent to $M_{-\theta}(B,A;U^*)$, while entrywise complex conjugation of diagonal real $A, B$ gives $\overline{M_\theta(A,B;U)} = M_{-\theta}(A,B;\bar{U})$. Since $M_\theta(A,B;U)$ is Hermitian, $e_k(M_\theta(A,B;U)) \in \R$, and Haar invariance under $U \mapsto \bar{U}$ and $U \mapsto U^*$ implies both $\E_U[e_k(M_{-\theta}(A,B;U))] = \E_U[e_k(M_\theta(A,B;U))]$ and $\E_U[e_k(M_\theta(A,B;U))] = \E_U[e_k(M_\theta(B,A;U))]$. Letting $\mathcal{V}_d^{(k)} = \operatorname{span}\{s_{(2^r,1^{k-2r})}\}$, the symmetric tensor $\E_U[e_k(M_\theta)]$ belongs to $(\Lambda_d^{(k)}\otimes \mathcal{V}_d^{(k)})\cap(\mathcal{V}_d^{(k)}\otimes\Lambda_d^{(k)}) = \mathcal{V}_d^{(k)}\otimes\mathcal{V}_d^{(k)}$, establishing~\eqref{eq:schur-collapse} with $C^{(k)}_{r,j}(\theta;d) = C^{(k)}_{j,r}(\theta;d) \in \R$. Because each $H_\theta(I)$ is linear in $e^{\pm i\theta}$, $C^{(k)}_{r,j}(\theta;d)$ is a real even trigonometric polynomial of degree at most~$k$, hence a real polynomial in $\cos\theta$ of degree at most~$k$. Moreover, $M_{\theta+\pi}(A,B;U) = -M_\theta(A,B;U)$ implies $e_k(M_{\theta+\pi}) = (-1)^k e_k(M_\theta)$, so $C^{(k)}_{r,j}(\theta+\pi;d) = (-1)^k C^{(k)}_{r,j}(\theta;d)$, proving parity $k \bmod 2$ in $\cos\theta$.
+For symmetry and reality, observe that $M_\theta(A,B;U) = U M_{-\theta}(B,A;U^*)U^*$ is unitarily equivalent to $M_{-\theta}(B,A;U^*)$, while for diagonal real $A, B$ entrywise complex conjugation gives
+\[
+  \overline{M_\theta(A,B;U)} = M_{-\theta}(A,B;\bar{U}).
+\]
+Since $M_\theta(A,B;U)$ is Hermitian, $e_k(M_\theta(A,B;U)) \in \R$, and Haar invariance under $U \mapsto \bar{U}$ and $U \mapsto U^*$ implies both $\E_U[e_k(M_{-\theta}(A,B;U))] = \E_U[e_k(M_\theta(A,B;U))]$ and $\E_U[e_k(M_\theta(A,B;U))] = \E_U[e_k(M_\theta(B,A;U))]$. Letting $\mathcal{V}_d^{(k)} = \operatorname{span}\{s_{(2^r,1^{k-2r})}\}$, the symmetric tensor $\E_U[e_k(M_\theta)]$ belongs to $(\Lambda_d^{(k)}\otimes \mathcal{V}_d^{(k)})\cap(\mathcal{V}_d^{(k)}\otimes\Lambda_d^{(k)}) = \mathcal{V}_d^{(k)}\otimes\mathcal{V}_d^{(k)}$, establishing~\eqref{eq:schur-collapse} with $C^{(k)}_{r,j}(\theta;d) = C^{(k)}_{j,r}(\theta;d) \in \R$. Because each $H_\theta(I)$ is linear in $e^{\pm i\theta}$, $C^{(k)}_{r,j}(\theta;d)$ is a real even trigonometric polynomial of degree at most~$k$, hence a real polynomial in $\cos\theta$ of degree at most~$k$. Moreover, $M_{\theta+\pi}(A,B;U) = -M_\theta(A,B;U)$ implies $e_k(M_{\theta+\pi}) = (-1)^k e_k(M_\theta)$, so $C^{(k)}_{r,j}(\theta+\pi;d) = (-1)^k C^{(k)}_{r,j}(\theta;d)$, proving parity $k \bmod 2$ in $\cos\theta$.
 
-In particular, at $\theta = \pi/2$ ($\cos\theta = 0$) every odd-order matrix $C^{(2m+1)}(\pi/2;d)$ vanishes identically. For even order $k = 2m$ at $\theta = \pi/2$, $M_{\pi/2}(A,B;U) = i[A, UBU^*]$ is the finite free commutator, for which Campbell's Weingarten factorization~\cite{Campbell2022} (see also~\cite[Theorem~1.1]{CMP2025}) proves $\E_U[e_{2m}(i[A,UBU^*])] = \gamma_{d,m}\,\tilde{e}_{2m}(A)\tilde{e}_{2m}(B)$, where $\tilde{e}_{2m}(A) = \sum_{j=0}^{2m}(-1)^j\frac{(d-j)!(d-2m+j)!}{d!(d-2m)!}e_j(A)e_{2m-j}(A) \in \mathcal{V}_d^{(2m)}$ is the degree-$2m$ coefficient of the symmetrized finite free convolution $p_A \boxplus_d \tilde{p}_A$. Hence $C^{(2m)}(\pi/2;d)$ has rank~$1$.
+In particular, at $\theta = \pi/2$ ($\cos\theta = 0$) every odd-order matrix $C^{(2m+1)}(\pi/2;d)$ vanishes identically. For even order $k = 2m$ at $\theta = \pi/2$, $M_{\pi/2}(A,B;U) = i[A, UBU^*]$ is the finite free commutator, for which Campbell's Weingarten factorization~\cite[Theorem~1.5]{Campbell2022} (restated as~\cite[Theorem~5.2]{CMP2025}) proves $\E_U[e_{2m}(i[A,UBU^*])] = \gamma_{d,m}\,\tilde{e}_{2m}(A)\tilde{e}_{2m}(B)$, where $\tilde{e}_{2m}(A) = \sum_{j=0}^{2m}(-1)^j\frac{(d-j)!(d-2m+j)!}{d!(d-2m)!}e_j(A)e_{2m-j}(A) \in \mathcal{V}_d^{(2m)}$ is the degree-$2m$ coefficient of the symmetrized finite free convolution $p_A \boxplus_d \tilde{p}_A$. Hence $C^{(2m)}(\pi/2;d)$ has rank~$1$.
 \end{proof}
 
-\section{Dimension-$2$ Dyson Trichotomy and Failure of Universality}
+\section{\texorpdfstring{The Case $d=2$ for $O(2)$, $U(2)$ and $Sp(2)$}{The case d=2 for O(2), U(2) and Sp(2)}}
 
-\begin{theorem}[Sharp $d=2$ Trichotomy]\label{thm:d2}
-Let $\beta\in\{1,2,4\}$ correspond to $G_\beta \in \{O(2), U(2), Sp(2)\}$, and let $A,B\in\mathcal{H}_2^{(G_\beta)}$ have eigenvalues $\bar{a}\pm\delta_a$ and $\bar{b}\pm\delta_b$ (each with multiplicity~$2$ in the $4\times 4$ embedding of $\mathcal{H}_2(\Hq)$). For $G_4 = Sp(2)$, $\det_4(xI_4 - M_\theta(A,B;U))$ is identically the square of a monic real quadratic polynomial for every $U \in Sp(2)$, so $P^{(Sp)}_{2,\theta}(A,B;x)$ is well-defined by~\eqref{eq:P-Sp}. Across all three symmetry classes,
+\begin{theorem}[Sharp thresholds at $d=2$]\label{thm:d2}
+Let $\beta\in\{1,2,4\}$ and let $G_\beta$ be $O(2)$, $U(2)$, $Sp(2)$, respectively. Let $A,B\in\mathcal{H}_2^{(G_\beta)}$ have eigenvalues $\bar{a}\pm\delta_a$ and $\bar{b}\pm\delta_b$ (each with multiplicity~$2$ in the $4\times 4$ embedding of $\mathcal{H}_2(\Hq)$). For $G_4 = Sp(2)$, $\det_4(xI_4 - M_\theta(A,B;U))$ is identically the square of a monic real quadratic polynomial for every $U \in Sp(2)$, so $P^{(Sp)}_{2,\theta}(A,B;x)$ is well-defined by~\eqref{eq:P-Sp}. Across all three symmetry classes,
 \[
   \Delta\bigl(P^{(G_\beta)}_{2,\theta}(A,B)\bigr) = 16\cos^2\theta\,(\bar{a}^2\delta_b^2 + \bar{b}^2\delta_a^2) + \frac{16}{\beta+1}\bigl(\beta - (\beta+1)\cos^2\theta\bigr)\,\delta_a^2\delta_b^2.
 \]
@@ -150,9 +169,9 @@ For $\beta = 4$, since $X \in \mathcal{H}_4(\C)$ satisfies $\tr(X) = 0$ and $X^2
 Simplifying $c_1^2 - 4c_0$ yields the stated discriminant formula. Since $16\cos^2\theta(\bar{a}^2\delta_b^2 + \bar{b}^2\delta_a^2) \ge 0$ with equality whenever $\bar{a}=\bar{b}=0$, $\Delta \ge 0$ for all $A,B \in \mathcal{H}_2^{(G_\beta)}$ if and only if $\cos^2\theta \le \beta/(\beta+1)$. Setting $\bar{a}=\bar{b}=0$, $\delta_a=\delta_b=1$, $\theta=0$ gives $P^{(G_\beta)}_{2,0}(x) = x^2 + \frac{4}{\beta+1}$.
 \end{proof}
 
-\section{Exact Jacobi Christoffel--Darboux Law and Anticommutator Annihilation}
+\section{A Jacobi Christoffel--Darboux Formula for Involutions}
 
-\begin{theorem}[Jacobi Christoffel--Darboux Law]\label{thm:jacobi-cd}
+\begin{theorem}[Jacobi Christoffel--Darboux formula]\label{thm:jacobi-cd}
 Let $d\ge 2$, $p,q\in\{0,\dots,d\}$, $A=I_p\oplus(-I_{d-p})$, $B=I_q\oplus(-I_{d-q})$, $r=\min(p,q,d-p,d-q)$, $\alpha=|p+q-d|$, and $\beta_J=|p-q|$. Then for every $\theta\in[0,\pi)$,
 \begin{equation}\label{eq:jacobi-cd}
   P^{(U)}_{d,\theta}(A,B;x) = (x - 2\cos\theta)^\alpha (x + 2\cos\theta)^{\beta_J}\, \widetilde{K}_r^{(\alpha,\beta_J)}\!\bigl(\alpha_+(x,\theta),\, \alpha_-(x,\theta)\bigr),
@@ -165,19 +184,19 @@ is the monic degree-$2r$ Christoffel--Darboux kernel of the Jacobi orthogonal po
 \end{theorem}
 
 \begin{proof}
-By Halmos's CS decomposition of two subspaces of $\C^d$, for almost every $U \in U(d)$ the pair $(A, UBU^*)$ is unitarily equivalent to a direct sum of $\alpha = |p+q-d|$ copies of $(\pm 1, \pm 1)$ (each contributing deterministic eigenvalue $+2\cos\theta$ to $M_\theta$), $\beta_J = |p-q|$ copies of $(\pm 1, \mp 1)$ (each contributing $-2\cos\theta$), and $r$ $2\times 2$ blocks $A_j = \sigma_z$, $V_j = c_j\sigma_z + s_j\sigma_x$ with principal angles $\phi_j\in[0,\pi/2]$ and $c_j=\cos(2\phi_j)\in[-1,1]$. Each $2\times 2$ block has characteristic polynomial
+By Halmos's two-subspace theorem (the CS decomposition) for two subspaces of $\C^d$~\cite{Halmos1969}, for almost every $U \in U(d)$ the pair $(A, UBU^*)$ is unitarily equivalent to a direct sum of $\alpha = |p+q-d|$ copies of $(\pm 1, \pm 1)$ (each contributing deterministic eigenvalue $+2\cos\theta$ to $M_\theta$), $\beta_J = |p-q|$ copies of $(\pm 1, \mp 1)$ (each contributing $-2\cos\theta$), and $r$ $2\times 2$ blocks $A_j = \sigma_z$, $V_j = c_j\sigma_z + s_j\sigma_x$ with principal angles $\phi_j\in[0,\pi/2]$ and $c_j=\cos(2\phi_j)\in[-1,1]$. Each $2\times 2$ block has characteristic polynomial
 \[
   \det\bigl(x I_2 - M_\theta(A_j, V_j)\bigr) = x^2 - 4c_j\cos\theta\,x + 4(c_j^2+\cos^2\theta-1) = 4\bigl(c_j-\alpha_+(x,\theta)\bigr)\bigl(c_j-\alpha_-(x,\theta)\bigr),
 \]
-since $\alpha_+ + \alpha_- = x\cos\theta$ and $\alpha_+\alpha_- = (x^2 + 4\cos^2\theta - 4)/4$. Under Haar measure on $U(d)$, $(c_1,\dots,c_r)$ follows the unitary Jacobi (MANOVA) ensemble with joint density proportional to $\prod_{1\le i<j\le r}(c_i-c_j)^2\prod_{j=1}^r(1-c_j)^\alpha(1+c_j)^{\beta_J}$~\cite[Proposition~3.6.3]{Forrester2010}. By the two-point Heine/Andr\'eief determinantal identity and the Christoffel--Darboux formula~\cite[Theorem~3.2.2]{Szego1975},
+since $\alpha_+ + \alpha_- = x\cos\theta$ and $\alpha_+\alpha_- = (x^2 + 4\cos^2\theta - 4)/4$. Under Haar measure on $U(d)$, $(c_1,\dots,c_r)$ follows the unitary Jacobi (MANOVA) ensemble with joint density proportional to $\prod_{1\le i<j\le r}(c_i-c_j)^2\prod_{j=1}^r(1-c_j)^\alpha(1+c_j)^{\beta_J}$ (see~\cite[eq.~(3.15)]{Forrester2006}, the case $\beta=2$, for the squared singular values $(1+c_j)/2$ of a rectangular block of a Haar unitary matrix; see also~\cite[Ch.~3]{Forrester2010}). By the two-point Heine/Andr\'eief determinantal identity and the Christoffel--Darboux formula~\cite[Theorem~3.2.2]{Szego1975},
 \[
   \E\!\left[\prod_{j=1}^r (c_j - u)(c_j - v)\right] = \frac{\pi_{r+1}(u)\pi_r(v) - \pi_r(u)\pi_{r+1}(v)}{u-v} = \frac{h_r}{k_r^2}\sum_{k=0}^r h_k^{-1} P_k^{(\alpha,\beta_J)}(u) P_k^{(\alpha,\beta_J)}(v).
 \]
 Multiplying by $4^r$ and evaluating at $(u,v) = (\alpha_+(x,\theta), \alpha_-(x,\theta))$ preserves the monic leading term $x^{2r}$ (since each block factor $4(c_j-\alpha_+)(c_j-\alpha_-)$ is monic quadratic in $x$), establishing~\eqref{eq:jacobi-cd}.
 \end{proof}
 
-\begin{corollary}[Confinement and Complete Real-Root Annihilation]\label{cor:annihilation}
-For all $d,p,q,\theta$, every non-deterministic real root of $P^{(U)}_{d,\theta}(A,B;x)$ lies strictly in $(-2,2)$. At $\theta=0$, $\widetilde{K}_r^{(\alpha,\beta_J)}(x/2,x/2) > 0$ for all $x\in\R$. Hence for every even $d=2n\ge 2$, the balanced finite free anticommutator $P^{(U)}_{2n,0}(I_n\oplus(-I_n),I_n\oplus(-I_n);x)$ has \emph{zero} real roots, whereas at $\theta=\pi/2$ it has $2n$ simple real roots in $(-2,2)$.
+\begin{corollary}[Location of real roots; the balanced anticommutator]\label{cor:annihilation}
+For all $d,p,q,\theta$, every non-deterministic real root of $P^{(U)}_{d,\theta}(A,B;x)$ lies strictly in $(-2,2)$. At $\theta=0$, $\widetilde{K}_r^{(\alpha,\beta_J)}(x/2,x/2) > 0$ for all $x\in\R$. Hence for every even $d=2n\ge 2$, the balanced finite free anticommutator $P^{(U)}_{2n,0}(I_n\oplus(-I_n),I_n\oplus(-I_n);x)$ has no real roots, whereas at $\theta=\pi/2$ it has $2n$ simple real roots in $(-2,2)$.
 \end{corollary}
 
 \begin{proof}
@@ -187,16 +206,19 @@ By Theorem~\ref{thm:jacobi-cd}, $\widetilde{K}_r^{(\alpha,\beta_J)}(u,v) = C\sum
 \]
 proving that every real zero of $\widetilde{K}_r^{(\alpha,\beta_J)}(\alpha_+,\alpha_-)$ lies strictly in $(-2,2)$. At $\theta=0$, $\alpha_+(x,0) = \alpha_-(x,0) = x/2 \in \R$ for \emph{all} $x\in\R$, so $\widetilde{K}_r^{(\alpha,\beta_J)}(x/2,x/2) = C\sum_{k=0}^r h_k^{-1}(P_k^{(\alpha,\beta_J)}(x/2))^2 \ge C h_0^{-1} > 0$ everywhere on $\R$. In the balanced case $d = 2n$, $p = q = n$, we have $\alpha = \beta_J = 0$ and $r = n$, so $P^{(U)}_{2n,0}(x)$ has no real roots. By contrast, at $\theta = \pi/2$ with $x = 2\cos\psi$, $\alpha_\pm(2\cos\psi, \pi/2) = \pm\sin\psi$, and $P_k(-s) = (-1)^k P_k(s)$ gives
 \[
-  \widetilde{K}_n^{(0,0)}(\sin\psi, -\sin\psi) = 4^n \frac{\pi_{n+1}(\sin\psi)\pi_n(-\sin\psi) - \pi_n(\sin\psi)\pi_{n+1}(-\sin\psi)}{2\sin\psi} = (-1)^n 4^n \frac{\pi_n(\sin\psi)\pi_{n+1}(\sin\psi)}{\sin\psi},
+\begin{aligned}
+  \widetilde{K}_n^{(0,0)}(\sin\psi, -\sin\psi) &= 4^n \frac{\pi_{n+1}(\sin\psi)\pi_n(-\sin\psi) - \pi_n(\sin\psi)\pi_{n+1}(-\sin\psi)}{2\sin\psi} \\
+  &= (-1)^n 4^n \frac{\pi_n(\sin\psi)\pi_{n+1}(\sin\psi)}{\sin\psi},
+\end{aligned}
 \]
-whose $n$ positive zeros in $\sin\psi \in (0,1)$ (from the strictly interlacing positive zeros of $P_n$ and $P_{n+1}$) produce $2n$ distinct simple real roots $x = \pm 2\sqrt{1-\xi_j^2} \in (-2,2)$.
+whose zeros with $\sin\psi \in (0,1)$ are the $n$ positive zeros $0<\xi_1<\dots<\xi_n<1$ of $P_nP_{n+1}$ (they are distinct because the zeros of $P_n$ and $P_{n+1}$ strictly interlace~\cite[Theorem~3.3.2]{Szego1975}). Each $\xi_j$ gives $\sin\psi=\xi_j$, so these produce $2n$ distinct simple real roots $x = 2\cos\psi = \pm 2\sqrt{1-\xi_j^2} \in (-2,2)$.
 \end{proof}
 
-\begin{remark}[Finite-$d$ Annihilation vs.\ Asymptotic Free Probability]\label{rem:free-contrast}
-In the $d\to\infty$ free probability limit, the anticommutator $\{a, b\}$ of two freely independent symmetric Bernoulli random variables ($\mu_a = \mu_b = \frac{1}{2}(\delta_{-1} + \delta_{+1})$) has an empirical spectral distribution supported entirely on $[-2,2] \subset \R$ (Vasilchuk~\cite{Vasilchuk2003}; cf.\ Nica--Speicher~\cite{NicaSpeicher1998} for the free commutator). Corollary~\ref{cor:annihilation} shows that at every finite dimension $d = 2n$, the \emph{expected characteristic polynomial} $P^{(U)}_{2n,0}$ behaves in the exact opposite way: all $2n$ of its roots are strictly non-real, approaching $[-2,2]$ from the complex plane only as $n\to\infty$.
+\begin{remark}[Comparison with the free anticommutator]\label{rem:free-contrast}
+In the $d\to\infty$ free probability limit, the anticommutator $\{a, b\}$ of two freely independent symmetric Bernoulli random variables ($\mu_a = \mu_b = \frac{1}{2}(\delta_{-1} + \delta_{+1})$) has an empirical spectral distribution supported entirely on $[-2,2] \subset \R$ (Vasilchuk~\cite{Vasilchuk2003}; cf.\ Nica--Speicher~\cite{NicaSpeicher1998} for the free commutator). Corollary~\ref{cor:annihilation} shows that at every finite dimension $d = 2n$, the \emph{expected characteristic polynomial} $P^{(U)}_{2n,0}$ behaves differently: all $2n$ of its roots are non-real.
 \end{remark}
 
-\section{Asymptotic Uniqueness of the Lie Bracket}
+\section{\texorpdfstring{Failure of Real-Rootedness for $\theta\neq\pi/2$}{Failure of real-rootedness away from the commutator}}
 
 For $d \ge 2$, define the inner real-rootedness cone half-angle around the commutator by
 \begin{equation}\label{eq:thetac}
@@ -204,7 +226,7 @@ For $d \ge 2$, define the inner real-rootedness cone half-angle around the commu
 \end{equation}
 (with the convention $\inf\emptyset = \pi/2$).
 
-\begin{theorem}[Uniqueness of the Lie Bracket]\label{thm:uniqueness}
+\begin{theorem}[Only $\theta=\pi/2$ can be real-rooted in all dimensions]\label{thm:uniqueness}
 Let $s_{\max}(k)$ denote the largest zero of the Legendre polynomial $P_k$.
 \begin{enumerate}
 \item For every $n\ge 1$ and every $\theta$ in the open interval $\bigl(\arcsin s_{\max}(n),\, \arcsin s_{\max}(n+1)\bigr)$ immediately below $\arcsin s_{\max}(n+1)$, the balanced involution polynomial $P^{(U)}_{2n,\theta}(I_n\oplus(-I_n),I_n\oplus(-I_n);x)$ has strictly non-real roots. Consequently,
@@ -229,19 +251,27 @@ At $x=0$, $\alpha_\pm(0,\theta) = \pm\sin\theta$, so Theorem~\ref{thm:jacobi-cd}
 \]
 with $c_m = 4^m / (k_m k_{m+1}) > 0$. Since $P^{(U)}_{2m,\theta}(x)$ is an even monic polynomial of degree $2m$, if all $2m$ roots are real then $P^{(U)}_{2m,\theta}(x) = \prod_{j=1}^m (x^2 - r_j^2)$ implies $(-1)^m P^{(U)}_{2m,\theta}(0) = \prod_{j=1}^m r_j^2 \ge 0$. Thus $P_m(\sin\theta)P_{m+1}(\sin\theta) < 0$ (with $\sin\theta > 0$) guarantees strictly non-real roots.
 
-For (1), strict interlacing of Legendre zeros~\cite[Theorem~3.3.2]{Szego1975} gives $0 \le s_{\max}(n) < s_{\max}(n+1) < 1$ with $P_k(1) = 1 > 0$. Hence for every $s \in (s_{\max}(n), s_{\max}(n+1))$, $P_n(s) > 0$ and $P_{n+1}(s) < 0$, so $P_n(\sin\theta)P_{n+1}(\sin\theta) < 0$ on the entire open interval $(\arcsin s_{\max}(n), \arcsin s_{\max}(n+1))$. Therefore no $\theta_0 < \arcsin s_{\max}(n+1)$ can satisfy $(\theta_0, \pi/2) \subseteq \Theta_{2n}^{(U)}$, yielding $\theta_c^{(U)}(2n) \ge \arcsin s_{\max}(n+1)$ and $\cos\theta_c^{(U)}(2n) \le \sqrt{1 - s_{\max}(n+1)^2}$. By Szeg\H{o}~\cite[Theorem~8.1.2]{Szego1975}, $\arccos s_{\max}(n+1) = j_{0,1}/(n+3/2) + O(n^{-3})$, giving $\sqrt{1 - s_{\max}(n+1)^2} = 2 j_{0,1}/d + O(d^{-2})$ with $d = 2n$.
+For (1), strict interlacing of Legendre zeros~\cite[Theorem~3.3.2]{Szego1975} gives $0 \le s_{\max}(n) < s_{\max}(n+1) < 1$ with $P_k(1) = 1 > 0$. Hence for every $s \in (s_{\max}(n), s_{\max}(n+1))$, $P_n(s) > 0$ and $P_{n+1}(s) < 0$, so $P_n(\sin\theta)P_{n+1}(\sin\theta) < 0$ on the entire open interval $(\arcsin s_{\max}(n), \arcsin s_{\max}(n+1))$. Therefore no $\theta_0 < \arcsin s_{\max}(n+1)$ can satisfy $(\theta_0, \pi/2) \subseteq \Theta_{2n}^{(U)}$, yielding
+\[
+  \theta_c^{(U)}(2n) \ge \arcsin s_{\max}(n+1) \quad\text{and}\quad \cos\theta_c^{(U)}(2n) \le \sqrt{1 - s_{\max}(n+1)^2}.
+\]
+Szeg\H{o}~\cite[Theorem~8.1.2]{Szego1975} gives the leading order $(n+1)\arccos s_{\max}(n+1)\to j_{0,1}$. The refined form below follows from the asymptotic formula for the zeros of Jacobi polynomials~\cite[(18.16.8)]{DLMF}, due to Frenzen and Wong~\cite{FrenzenWong1985}, applied to $P_{n+1} = P_{n+1}^{(0,0)}$, for which $\rho = n+\frac{3}{2}$ and $\phi_1 = j_{0,1}/\rho$; there the $\rho^{-2}$ correction term is $O(\rho^{-3})$ because $1-\phi_1\cot\phi_1 = O(\phi_1^2)$, and the remainder is $\phi_1^2\,O(\rho^{-3})$. Thus
+\[
+  \arccos s_{\max}(n+1) = \frac{j_{0,1}}{n+3/2} + O(n^{-3}), \quad\text{giving}\quad \sqrt{1 - s_{\max}(n+1)^2} = \frac{2 j_{0,1}}{d} + O(d^{-2})
+\]
+with $d = 2n$.
 
 For (2), $\theta = 0$ is already handled for all $m \ge 1$ by Corollary~\ref{cor:annihilation}. By $\theta \leftrightarrow \pi - \theta$ symmetry, fix any $\theta \in (0, \pi/2)$ and set $\alpha := \pi/2 - \theta \in (0,\pi/2)$, so $\sin\theta = \cos\alpha \in (0,1)$. By Stieltjes's expansion~\cite[Theorem~8.21.5]{Szego1975},
 \[
-  P_m(\cos\alpha) = \frac{2}{\sqrt{\pi}}\frac{\Gamma(m+1)}{\Gamma(m+\frac{3}{2})}\left[\frac{\cos\phi_m}{\sqrt{2\sin\alpha}} + \frac{\sin(\phi_m + \alpha)}{4(m+\frac{3}{2})(2\sin\alpha)^{3/2}} + O(m^{-2})\right], \qquad \phi_m = \Bigl(m + \frac{1}{2}\Bigr)\alpha - \frac{\pi}{4},
+  P_m(\cos\alpha) = \frac{2}{\sqrt{\pi}}\frac{\Gamma(m+1)}{\Gamma(m+\frac{3}{2})}\left[\frac{\cos\phi_m}{\sqrt{2\sin\alpha}} + \frac{\sin(\phi_m + \alpha)}{4(m+\frac{3}{2})(2\sin\alpha)^{3/2}} + O(m^{-2})\right],
 \]
-whence multiplying $P_m(\cos\alpha)$ and $P_{m+1}(\cos\alpha)$ yields
+where $\phi_m = (m + \frac{1}{2})\alpha - \frac{\pi}{4}$, whence multiplying $P_m(\cos\alpha)$ and $P_{m+1}(\cos\alpha)$ yields
 \begin{equation}\label{eq:stieltjes-prod}
   P_m(\cos\alpha)P_{m+1}(\cos\alpha) = \frac{\cos\alpha + \sin((2m+2)\alpha)}{\pi m\sin\alpha} + O(m^{-2}).
 \end{equation}
 Notice that for $\phi \in [0, 2\pi)$ and $\alpha \in (0,\pi/2)$, writing $\phi = \frac{3\pi}{2} + \delta$ with $|\delta| \le \pi$ gives $\cos\alpha + \sin\phi = \cos\alpha - \cos\delta$, which is strictly negative if and only if $|\delta| < \alpha$ (i.e., the distance of $\phi$ from $\frac{3\pi}{2}$ modulo $2\pi$ is strictly less than $\alpha$).
 \begin{itemize}
-\item \emph{Irrational case ($\alpha/\pi \notin \Q$):} The sequence $\{(2m+2)\alpha \bmod 2\pi\}_{m\ge 1}$ is dense in $[0,2\pi)$, so $\cos\alpha + \sin((2m+2)\alpha) < -(1-\cos\alpha)/2 < 0$ for infinitely many $m$, giving $P_m(\cos\alpha)P_{m+1}(\cos\alpha) < 0$ by~\eqref{eq:stieltjes-prod}.
+\item \emph{Irrational case ($\alpha/\pi \notin \Q$):} The sequence $\{(2m+2)\alpha \bmod 2\pi\}_{m\ge 1}$ is dense in $[0,2\pi)$, so for infinitely many $m$ we have $\cos\alpha + \sin((2m+2)\alpha) < -(1-\cos\alpha)/2 < 0$, giving $P_m(\cos\alpha)P_{m+1}(\cos\alpha) < 0$ by~\eqref{eq:stieltjes-prod}.
 \item \emph{Rational case ($\alpha/\pi = p/q \in \Q$ in lowest terms, $0 < p/q < 1/2$, $q \ge 3$):} Since $\gcd(p,q) = 1$, as $m$ varies over $\N$, $(2m+2)\alpha = (m+1)\frac{2p\pi}{q} \pmod{2\pi}$ visits every integer multiple of $\Delta := \frac{2\pi}{q}$ modulo $2\pi$ (for both odd and even $q$). The minimum distance from $\{k\Delta : k\in\Z\}$ to $\frac{3\pi}{2} = \frac{3q}{4}\Delta$ is
 \[
   d_{\min} = \frac{2\pi}{q}\min_{k\in\Z}\Bigl|k - \frac{3q}{4}\Bigr| = \begin{cases}
@@ -264,29 +294,33 @@ for all sufficiently large $k$.
 Thus every $\theta \in [0,\pi)\setminus\{\pi/2\}$ fails real-rootedness in infinitely many even dimensions, proving $\bigcap_{d\ge 2}\Theta_d^{(U)} \subseteq \{\pi/2\}$.
 \end{proof}
 
-\section{Hard-Edge Bessel Criticality, Quantized Revival, and Dyson Monotonicity}
+\section{\texorpdfstring{Hard-Edge and Bulk Asymptotics, and the Case $d=4$}{Hard-edge and bulk asymptotics, and the case d=4}}
 
 To analyze the fine real-root structure of the balanced involution polynomial $P^{(U)}_{2n,\theta}(I_n\oplus(-I_n),I_n\oplus(-I_n);x)$, define the unnormalized Legendre Christoffel--Darboux kernel
 \begin{equation}\label{eq:Kn-def}
   K_n(u,v) := \sum_{k=0}^n (2k+1)\,P_k(u)P_k(v) = (n+1)\,\frac{P_{n+1}(u)P_n(v) - P_n(u)P_{n+1}(v)}{u-v},
 \end{equation}
-which satisfies $P^{(U)}_{2n,\theta}(I_n\oplus(-I_n),I_n\oplus(-I_n);2\cos\psi) = c_n'\, K_n(\cos(\psi-\theta),\cos(\psi+\theta))$ with $c_n' = 2\cdot 4^n / ((2n+1) k_n^2) > 0$ by Theorem~\ref{thm:jacobi-cd}. Define the complete real-root annihilation threshold
+which satisfies $P^{(U)}_{2n,\theta}(I_n\oplus(-I_n),I_n\oplus(-I_n);2\cos\psi) = c_n'\, K_n(\cos(\psi-\theta),\cos(\psi+\theta))$ with $c_n' = 2\cdot 4^n / ((2n+1) k_n^2) > 0$ by Theorem~\ref{thm:jacobi-cd}. Define the threshold below which no real roots occur,
 \begin{equation}\label{eq:theta-zero}
-  \theta_{\mathrm{zero}}(n) := \sup\bigl\{\theta \in [0,\pi/2] : P^{(U)}_{2n,\theta}(I_n\oplus(-I_n),I_n\oplus(-I_n);x) \text{ has zero real roots}\bigr\}.
+  \theta_{\mathrm{zero}}(n) := \sup\bigl\{\theta \in [0,\pi/2] : P^{(U)}_{2n,\theta}(I_n\oplus(-I_n),I_n\oplus(-I_n);x) \text{ has no real roots}\bigr\}.
 \end{equation}
 
-\begin{theorem}[Hard-Edge Bessel Constant and Real-Root Birth]\label{thm:bessel}
+\begin{theorem}[Hard-edge limit and the constant $u_*$; computer-assisted]\label{thm:bessel}
 Under the microscopic hard-edge scaling $\psi = y/(n+1)$, $\theta = u/(n+1)$,
-\begin{equation}\label{eq:bessel-limit}
-  \lim_{n\to\infty}\frac{1}{(n+1)^2}K_n\!\left(\cos\frac{y-u}{n+1},\cos\frac{y+u}{n+1}\right) = 2\mathcal{B}(y,u) := \frac{(y+u)J_0(y-u)J_1(y+u)-(y-u)J_1(y-u)J_0(y+u)}{2yu},
-\end{equation}
+\begin{multline}\label{eq:bessel-limit}
+  \lim_{n\to\infty}\frac{1}{(n+1)^2}K_n\!\left(\cos\frac{y-u}{n+1},\cos\frac{y+u}{n+1}\right) \\
+  = 2\mathcal{B}(y,u) := \frac{(y+u)J_0(y-u)J_1(y+u)-(y-u)J_1(y-u)J_0(y+u)}{2yu},
+\end{multline}
 uniformly on compact subsets of $[0,\infty) \times (0,\infty)$, where $\mathcal{B}(y,u) = \int_0^1 t\,J_0((y-u)t)J_0((y+u)t)\,dt$. Moreover, the global positivity threshold $u_* := \inf\{u > 0 : \inf_{y\ge 0}\mathcal{B}(y,u) \le 0\}$ is attained at a unique tangent zero $(y_*, u_*)$ satisfying
 \begin{equation}\label{eq:bessel-system}
-  (y+u)J_0(y-u)J_1(y+u) - (y-u)J_1(y-u)J_0(y+u) = 0, \qquad J_0(y-u)J_0(y+u) - J_1(y-u)J_1(y+u) = 0,
+\begin{gathered}
+  (y+u)J_0(y-u)J_1(y+u) - (y-u)J_1(y-u)J_0(y+u) = 0, \\
+  J_0(y-u)J_0(y+u) - J_1(y-u)J_1(y+u) = 0,
+\end{gathered}
 \end{equation}
-with Krawczyk-certified values
+with values certified by the interval-arithmetic computation described in Remark~\ref{rem:certificate},
 \[
-  u_* = 1.33693515729339750442358735151\ldots, \qquad y_* = 3.09315439267572597153852399567\ldots
+  u_* = 1.33693515729339750442358735151\ldots, \qquad y_* = 3.09315439267572597153852399566\ldots
 \]
 Specifically, $\mathcal{B}(y,u) > 0$ for all $(y,u) \in [0,\infty) \times [0, u_*)$, $\mathcal{B}(y, u_*) > 0$ for all $y \in [0,\infty)\setminus\{y_*\}$, and $\mathcal{B}(y_*, u) < 0$ for $u \in (u_*, 1.337]$. Consequently,
 \begin{equation}\label{eq:theta-zero-upper}
@@ -295,7 +329,7 @@ Specifically, $\mathcal{B}(y,u) > 0$ for all $(y,u) \in [0,\infty) \times [0, u_
 \end{theorem}
 
 \begin{proof}
-By the Mehler--Heine formula~\cite[Theorem~8.1.1]{Szego1975}, $P_k(\cos(z/(n+1))) = J_0(z\frac{k+1/2}{n+1}) + o(1)$ uniformly for $0 \le k \le n$ and $z$ in compact subsets of $\R$. Viewing $(n+1)^{-2}\sum_{k=0}^n (2k+1) P_k(\cos\frac{y-u}{n+1}) P_k(\cos\frac{y+u}{n+1})$ as a Riemann sum on $[0,1]$ gives uniform convergence on compact subsets to $2\int_0^1 t\,J_0((y-u)t)J_0((y+u)t)\,dt$, which evaluates to the right-hand side of~\eqref{eq:bessel-limit} by Lommel's integral~\cite[\S 5.11]{Watson1944}.
+By the Mehler--Heine formula~\cite[Theorem~8.1.1]{Szego1975}, in the uniform form given by Hilb's formula~\cite[Theorem~8.21.6]{Szego1975}, $P_k(\cos(z/(n+1))) = J_0(z\frac{k+1/2}{n+1}) + o(1)$ uniformly for $0 \le k \le n$ and $z$ in compact subsets of $\R$. Viewing $(n+1)^{-2}\sum_{k=0}^n (2k+1) P_k(\cos\frac{y-u}{n+1}) P_k(\cos\frac{y+u}{n+1})$ as a Riemann sum on $[0,1]$ gives uniform convergence on compact subsets to $2\int_0^1 t\,J_0((y-u)t)J_0((y+u)t)\,dt$, which evaluates to the right-hand side of~\eqref{eq:bessel-limit} by Lommel's integral~\cite[\S 5.11]{Watson1944}.
 
 Set $f_1(y,u) := (y+u)J_0(y-u)J_1(y+u) - (y-u)J_1(y-u)J_0(y+u) = 4yu\,\mathcal{B}(y,u)$, $f_2(y,u) := J_0(y-u)J_0(y+u) - J_1(y-u)J_1(y+u)$, and $g(y,u) := J_0(y-u)J_0(y+u) + J_1(y-u)J_1(y+u)$. Direct differentiation using $J_0' = -J_1$ and $(zJ_1)' = zJ_0$ gives the exact identities
 \[
@@ -311,27 +345,45 @@ To prove global positivity on $[0,\infty) \times [0, u_*)$, we split into $y \ge
 \]
 with $|\varepsilon_0(z)| \le \frac{1}{8z} + \frac{9}{128z^2}$ and $|\varepsilon_1(z)| \le \frac{3}{8z} + \frac{15}{128z^2}$. Writing $a = y-v$, $b = y+v$, for $v \in [0, 1/2]$ and $y \ge 10$ we have $g(y,v) = \frac{2}{\pi\sqrt{ab}}(\cos(2v) + R_g(y,v))$ with $\cos(2v) \ge \cos(1) > 0.54$ and $|R_g| \le 0.11 < 0.54$, so $\mathcal{B}(y,u) = \frac{1}{2u}\int_0^u g(y,v)\,dv > 0$ for all $u \in [0, 1/2]$. For $u \in [1/2, 1.337]$ and $y \ge 10$, $f_1(y,u) = \frac{2}{\pi\sqrt{y^2-u^2}}\bigl(y\sin(2u) - u\cos(2y) + R_f(y,u)\bigr)$ with $\sin(2u) \ge \sin(2.674) > 0.450$ and $\frac{u + |R_f|}{y} < 0.249 < 0.450$, giving $f_1(y,u) > 0$ and hence $\mathcal{B}(y,u) > 0$.
 \item \emph{Compact region ($0 \le y \le 10$, $0 \le u \le 1.337$):} Using outward-rounded interval arithmetic with point power-series evaluation of $J_0, J_1$ (with rigorous Lagrange tail bounds) and the global Lipschitz bounds $|J_0'| = |J_1| \le 1$, $|J_1'| = \frac{1}{2}|J_0 - J_2| \le 1$ (implemented in the accompanying certification script), we rigorously verify: $g(y,v) > 0$ on $[0,10]\times[0,1/2]$; $f_2(s,u) > 0$ on $[0,1/2]\times[1/2,1.337]$; and $f_1(y,u) > 0$ on $([1/2,10]\times[1/2,1.337]) \setminus D$, where $D := [2.95, 3.25] \times [1.30, 1.337]$.
-\item \emph{Local bifurcation box $D$:} The 2D Krawczyk interval operator certifies existence and uniqueness of a solution $(y_*, u_*)$ of~\eqref{eq:bessel-system} in a $10^{-30}$-box strictly interior to $D$ to $30$ decimal digits, while interval evaluation on $D$ certifies $\partial_u f_1 < 0$ and $\partial_y^2 f_1 > 0$ everywhere on $D$ (extending uniqueness to all of $D$). By strict convexity in $y$ at $u = u_*$, $f_1(y, u_*) > 0$ for all $y \in [2.95, 3.25]\setminus\{y_*\}$. By strict monotonicity in $u$, $f_1(y,u) > f_1(y,u_*) \ge 0$ for all $(y,u) \in [2.95,3.25]\times[1.30, u_*)$, whereas $f_1(y_*, u) < f_1(y_*, u_*) = 0$ for all $u \in (u_*, 1.337]$.
+\item \emph{Local box $D$:} The two-dimensional Krawczyk interval operator~\cite{Krawczyk1969,Moore1977} certifies existence and uniqueness of a solution $(y_*, u_*)$ of~\eqref{eq:bessel-system} in a $10^{-30}$-box strictly interior to $D$ to $30$ decimal digits, while interval evaluation on $D$ certifies $\partial_u f_1 < 0$ and $\partial_y^2 f_1 > 0$ everywhere on $D$ (extending uniqueness to all of $D$). By strict convexity in $y$ at $u = u_*$, $f_1(y, u_*) > 0$ for all $y \in [2.95, 3.25]\setminus\{y_*\}$. By strict monotonicity in $u$, $f_1(y,u) > f_1(y,u_*) \ge 0$ for all $(y,u) \in [2.95,3.25]\times[1.30, u_*)$, whereas $f_1(y_*, u) < f_1(y_*, u_*) = 0$ for all $u \in (u_*, 1.337]$.
 \end{enumerate}
 Combining (1)--(3) proves global positivity on $[0,\infty)\times[0,u_*)$ and the exact characterization of $u_*$.
 
 Finally, fix any $\varepsilon > 0$ with $u_* + \varepsilon \le 1.337$. Since $\mathcal{B}(y_*, u_*+\varepsilon) < 0$, uniform convergence in~\eqref{eq:bessel-limit} implies $K_n(\cos\frac{y_*-(u_*+\varepsilon)}{n+1}, \cos\frac{y_*+(u_*+\varepsilon)}{n+1}) < 0$ for all sufficiently large $n$. Meanwhile at $\psi = 0$, $K_n(\cos\theta, \cos\theta) = \sum_{k=0}^n (2k+1) P_k(\cos\theta)^2 > 0$. By the Intermediate Value Theorem, $K_n(\cos(\psi-\theta),\cos(\psi+\theta))$ has a zero in $\psi \in (0, y_*/(n+1))$ at $\theta = (u_*+\varepsilon)/(n+1)$, hence $P^{(U)}_{2n,\theta}$ has real roots and $\theta_{\mathrm{zero}}(n) \le (u_*+\varepsilon)/(n+1)$. Letting $\varepsilon \downarrow 0$ establishes~\eqref{eq:theta-zero-upper}.
 \end{proof}
 
-\begin{remark}[Asymptotic Lower Bound for $\theta_{\mathrm{zero}}(n)$]
-The matching lower bound $\liminf_{n\to\infty}(n+1)\theta_{\mathrm{zero}}(n) \ge u_*$ (yielding $(n+1)\theta_{\mathrm{zero}}(n) \to u_*$) is supported by bulk positivity of Proposition~\ref{prop:darboux} (since $\sin((2n+2)\theta) = \sin(2u) > 0$ for $0 < u < \pi/2$) and confirmed numerically to $O(n^{-2})$ accuracy; a complete analytic proof of the lower bound would additionally require uniform control of the intermediate transition regime $y \to \infty$, $\psi \to 0$.
+\begin{remark}[The computer-assisted part of Theorem~\ref{thm:bessel}, and how to rerun it]\label{rem:certificate}
+Steps~(2) and~(3) of the proof above, and the final numerical inequalities of step~(1), are verified by Check~6 (function \texttt{check\_theorem\_6}) of the script \texttt{certify\_first\_principles.py} distributed with this paper; the remaining steps are analytic. The script uses outward-rounded interval arithmetic from \texttt{mpmath.iv}~\cite{mpmath} and SymPy~\cite{SymPy2017} for the symbolic identities. The certificate consists of the following.
+\begin{enumerate}
+\item[(i)] \emph{Bessel enclosures.} $J_0$ and $J_1$ are evaluated by their power series truncated after $45$ terms ($40$ in step~(2)), plus an interval of radius twice the first omitted term; the script asserts that the ratio of consecutive omitted terms is below $1/2$, so this interval contains the tail.
+\item[(ii)] \emph{Krawczyk test.} Let $F = (f_1,f_2)$ be the left-hand sides of~\eqref{eq:bessel-system}, let $\tilde z = (\tilde y,\tilde u)$ be an approximate zero computed by \texttt{mpmath.findroot}, let $X$ be the box of radius $10^{-30}$ about $\tilde z$, let $C$ be the inverse of the Jacobian of $F$ at $\tilde z$, and let $K(X) = \tilde z - C F(\tilde z) + (I - C\,J_F(X))(X - \tilde z)$, where $J_F(X)$ is an interval enclosure of the Jacobian over $X$; all of this is computed with $50$ significant digits. The script asserts $K(X) \subset \operatorname{int} X$, which implies that $F$ has exactly one zero in $X$ and that this zero lies in $K(X)$~\cite{Krawczyk1969,Moore1977}. The printed enclosure $K(X)$ has width below $10^{-45}$ in each coordinate, and the decimal expansions of $u_*$ and $y_*$ given in Theorem~\ref{thm:bessel} are truncations of it. The script also asserts $K(X) \subset D$.
+\item[(iii)] \emph{Positivity on the compact region.} Adaptive bisection, at $25$ significant digits, using the enclosure $J_\nu(z) \in J_\nu(z_0) + [-r,r]$ for $z \in [z_0 - r, z_0 + r]$ (valid because $|J_0'|, |J_1'| \le 1$), proves $g > 0$ on $[0,10]\times[0,1/2]$, $f_2 > 0$ on $[0,1/2]\times[1/2,1.337]$, $f_1 > 0$ on the three rectangles $[1/2,10]\times[1/2,1.30]$, $[1/2,2.95]\times[1.30,1.337]$ and $[3.25,10]\times[1.30,1.337]$ that cover $([1/2,10]\times[1/2,1.337])\setminus D$, and $-\partial_u f_1 = -2y\,g > 0$ and $\partial_y^2 f_1 > 0$ on $D$. In our run this used $1689$ boxes outside $D$ and $3$ boxes in $D$.
+\item[(iv)] \emph{Tail.} The two inequalities that conclude the two cases of step~(1) are checked in interval arithmetic.
+\end{enumerate}
+To rerun the certificate, install the dependencies listed in \texttt{requirements.txt} (SymPy $\ge 1.13$, mpmath $\ge 1.3$) and run
+\[
+  \texttt{python -B -W error certify\_first\_principles.py}
+\]
+from the repository root. The script runs all seven checks (Check~6 is the one used here) and exits with status~$0$ only if every assertion holds. With Python~3.12.10, SymPy~1.14.0 and mpmath~1.3.0 the full run takes about $11$ seconds on a desktop computer.
 \end{remark}
 
-\begin{proposition}[Darboux Bulk Sine-Kernel Cancellation]\label{prop:darboux}
+\begin{remark}[Asymptotic Lower Bound for $\theta_{\mathrm{zero}}(n)$]
+The matching lower bound $\liminf_{n\to\infty}(n+1)\theta_{\mathrm{zero}}(n) \ge u_*$ (yielding $(n+1)\theta_{\mathrm{zero}}(n) \to u_*$) is supported by bulk positivity of Proposition~\ref{prop:darboux} (since $\sin((2n+2)\theta) = \sin(2u) > 0$ for $0 < u < \pi/2$) and by numerical computation to $O(n^{-2})$ accuracy (this computation is not part of the accompanying script); a complete analytic proof of the lower bound would additionally require uniform control of the intermediate transition regime $y \to \infty$, $\psi \to 0$.
+\end{remark}
+
+\begin{proposition}[Bulk asymptotics]\label{prop:darboux}
 Uniformly on compact subsets of $\{(\psi,\theta) : 0 < \theta < \psi < \pi - \theta\}$, the Legendre Christoffel--Darboux kernel~\eqref{eq:Kn-def} obeys
 \begin{equation}\label{eq:darboux}
-  K_n\bigl(\cos(\psi-\theta),\cos(\psi+\theta)\bigr) = \frac{1}{\pi\sqrt{\sin(\psi-\theta)\sin(\psi+\theta)}}\left[\frac{\sin((2n+2)\theta)}{\sin\theta} - \frac{\cos((2n+2)\psi)}{\sin\psi}\right] + O(n^{-1}).
+\begin{split}
+  K_n\bigl(\cos(\psi-\theta),\cos(\psi+\theta)\bigr) &= \frac{1}{\pi\sqrt{\sin(\psi-\theta)\sin(\psi+\theta)}}\left[\frac{\sin((2n+2)\theta)}{\sin\theta} - \frac{\cos((2n+2)\psi)}{\sin\psi}\right] \\
+  &\quad + O(n^{-1}).
+\end{split}
 \end{equation}
 At the quantized phases $\theta_m = m\pi/(2n+2)$ ($1\le m\le n+1$), the non-oscillatory bulk drift $\sin((2n+2)\theta_m)$ vanishes identically.
 \end{proposition}
 
 \begin{proof}
-Set $N := n + 1$, $p_1 := \psi - \theta \in (0,\pi)$, and $p_2 := \psi + \theta \in (0,\pi)$, so $u - v = \cos p_1 - \cos p_2 = 2\sin\psi\sin\theta > 0$. By Darboux's asymptotic formula~\cite[Theorem~8.21.2]{Szego1975}, uniformly on compact subsets of $(0,\pi)$,
+Set $N := n + 1$, $p_1 := \psi - \theta \in (0,\pi)$, and $p_2 := \psi + \theta \in (0,\pi)$, so $u - v = \cos p_1 - \cos p_2 = 2\sin\psi\sin\theta > 0$. By Laplace's asymptotic formula~\cite[Theorem~8.21.2]{Szego1975} (the Legendre case of Darboux's formula~\cite[Theorem~8.21.8]{Szego1975}; replacing $k$ by $k+\frac{1}{2}$ in the amplitude changes the right-hand side by $O(k^{-3/2})$), uniformly on compact subsets of $(0,\pi)$,
 \[
   P_k(\cos\phi) = \sqrt{\frac{2}{\pi(k+\frac{1}{2})\sin\phi}}\cos\!\left(\Bigl(k+\frac{1}{2}\Bigr)\phi - \frac{\pi}{4}\right) + O(k^{-3/2}).
 \]
@@ -347,26 +399,32 @@ where
 Expanding $A - B$ via the product-to-sum identity $\cos\alpha\cos\beta = \frac{1}{2}(\cos(\alpha-\beta) + \cos(\alpha+\beta))$ using $p_1 + p_2 = 2\psi$ and $p_2 - p_1 = 2\theta$ gives $A - B = \sin\psi\sin(2N\theta) - \sin\theta\cos(2N\psi)$. Multiplying by $N/(u-v) = N/(2\sin\psi\sin\theta)$ cancels both $N$ and the factor of $2$, yielding~\eqref{eq:darboux}.
 \end{proof}
 
-\begin{conjecture}[Quantized Real-Root Revival]\label{conj:revival}
-For every $n\ge 1$ and every $1\le m\le n+1$, the balanced involution polynomial $P^{(U)}_{2n,\theta_m}(I_n\oplus(-I_n),I_n\oplus(-I_n);x)$ at $\theta_m = m\pi/(2n+2)$ has $2n$ distinct real roots, and the real-rooted locus in $[0,\pi/2]$ decomposes into exactly $n$ disjoint closed intervals containing $\theta_1,\dots,\theta_n$ respectively. (Certified rigorously via 50-digit interval arithmetic IVT for all $1\le n\le 12$, i.e., all $90/90$ quantized angles, and verified numerically up to $n=200$.)
-\end{conjecture}
+\begin{conjecture}[Real roots at the phases $\theta_m$]\label{conj:revival}
+For every $n\ge 1$ and every $1\le m\le n+1$, the balanced involution polynomial $P^{(U)}_{2n,\theta_m}(I_n\oplus(-I_n),I_n\oplus(-I_n);x)$ at $\theta_m = m\pi/(2n+2)$ has $2n$ distinct real roots, and the real-rooted locus in $[0,\pi/2]$ decomposes into exactly $n$ disjoint closed intervals containing $\theta_1,\dots,\theta_n$ respectively. \end{conjecture}
+
+\begin{remark}
+The first assertion of Conjecture~\ref{conj:revival} (real-rootedness with $2n$ distinct roots at $\theta_m$) has been verified for all $1\le n\le 12$ and $1\le m\le n+1$ ($90$ pairs $(n,m)$) by $50$-digit interval evaluation of $K_n(\cos(\psi-\theta_m),\cos(\psi+\theta_m))$ on a grid in $\psi\in[0,\pi/2]$ and counting $n$ certified sign changes (Check~6 of the accompanying script). The interval-decomposition assertion is not checked by the script; the author reports numerical verification of the conjecture up to $n=200$, which is likewise not part of the accompanying script.
+\end{remark}
 
 Finally, for even $d = 2n$ and $G \in \{O, U, Sp\}$, define the balanced-involution real-rootedness threshold
 \begin{equation}\label{eq:thetac-inv}
-  \theta_{c,\mathrm{inv}}^{(G)}(2n) := \inf\Bigl\{\theta_0 \in [0,\pi/2] : P^{(G)}_{2n,\theta}\bigl(I_n\oplus(-I_n),\,I_n\oplus(-I_n);\,x\bigr) \text{ is real-rooted for all } \theta\in[\theta_0,\pi/2]\Bigr\},
+\begin{split}
+  \theta_{c,\mathrm{inv}}^{(G)}(2n) := \inf\Bigl\{\theta_0 \in [0,\pi/2] :{}& P^{(G)}_{2n,\theta}\bigl(I_n\oplus(-I_n),\,I_n\oplus(-I_n);\,x\bigr) \\
+  &\text{is real-rooted for all } \theta\in[\theta_0,\pi/2]\Bigr\},
+\end{split}
 \end{equation}
 using the reduced characteristic polynomial~\eqref{eq:P-Sp} for $G = Sp$.
 
-\begin{proposition}[Strict Dyson-Index Monotonicity at $d=4$]\label{prop:dyson4}
+\begin{proposition}[Balanced involutions at $d=4$ for $O$, $U$, $Sp$]\label{prop:dyson4}
 For balanced involutions $A = B = I_2 \oplus (-I_2)$ in $d = 4$, the real-rootedness cone around $\theta = \pi/2$ satisfies strict monotonicity in the Dyson index $\beta \in \{1,2,4\}$:
 \begin{equation}\label{eq:dyson4}
   \cos^2\theta_{c,\mathrm{inv}}^{(O)}(4) = \frac{20-2\sqrt{10}}{45} < \cos^2\theta_{c,\mathrm{inv}}^{(U)}(4) = \frac{2}{5} < \cos^2\theta_{c,\mathrm{inv}}^{(Sp)}(4) = \frac{112-8\sqrt{7}}{189}.
 \end{equation}
-Moreover, at $\theta = 0$ the balanced anticommutator polynomial $P^{(G)}_{4,0}(I_2\oplus(-I_2),I_2\oplus(-I_2);x)$ has zero real roots across all three symmetry classes $G \in \{O, U, Sp\}$.
+Moreover, at $\theta = 0$ the balanced anticommutator polynomial $P^{(G)}_{4,0}(I_2\oplus(-I_2),I_2\oplus(-I_2);x)$ has no real roots for all three symmetry classes $G \in \{O, U, Sp\}$.
 \end{proposition}
 
 \begin{proof}
-By the CS decomposition for $O(4)$, $U(4)$, and $Sp(4)$~\cite[Proposition~3.6.3]{Forrester2010}, the (reduced) characteristic polynomial of $M_\theta(I_2\oplus(-I_2), I_2\oplus(-I_2); U)$ is $\prod_{j=1}^2 \bigl(x^2 - 4c_j t x + 4(c_j^2 + t^2 - 1)\bigr)$ with $t = \cos\theta$, where $(c_1, c_2) \in [-1,1]^2$ has joint density proportional to $|c_1 - c_2|^\beta \prod_{j=1}^2 (1 - c_j^2)^{(\beta-2)/2}$. Integrating directly over $[-1,1]^2$ yields the exact even quartics $P^{(G)}_{4,\theta}(x) = x^4 + c_2^{(G)}(t) x^2 + c_0^{(G)}(t)$:
+By the CS decomposition for $O(4)$, $U(4)$, and $Sp(4)$ (see~\cite[eq.~(3.15)]{Forrester2006} with $n_1=n_2=2$, $N=4$ and $y_j=(1+c_j)/2$; see also~\cite[Ch.~3]{Forrester2010}), the (reduced) characteristic polynomial of $M_\theta(I_2\oplus(-I_2), I_2\oplus(-I_2); U)$ is $\prod_{j=1}^2 \bigl(x^2 - 4c_j t x + 4(c_j^2 + t^2 - 1)\bigr)$ with $t = \cos\theta$, where $(c_1, c_2) \in [-1,1]^2$ has joint density proportional to $|c_1 - c_2|^\beta \prod_{j=1}^2 (1 - c_j^2)^{(\beta-2)/2}$. Integrating directly over $[-1,1]^2$ yields the exact even quartics $P^{(G)}_{4,\theta}(x) = x^4 + c_2^{(G)}(t) x^2 + c_0^{(G)}(t)$:
 \begin{align*}
   P^{(O)}_{4,\theta}(x) &= x^4 + \frac{8}{9}(3t^2 - 4)x^2 + \frac{16}{45}(45t^4 - 40t^2 + 8), \\
   P^{(U)}_{4,\theta}(x) &= x^4 + \frac{8}{15}(5t^2 - 8)x^2 + \frac{16}{15}(3t^2 - 2)(5t^2 - 2), \\
@@ -382,22 +440,30 @@ whose unique positive roots in $t^2$ are $t_{\mathrm{disc}}^2 \approx 0.6985, 0.
 \[
   t_{c,O}^2 = \frac{20 - 2\sqrt{10}}{45} \approx 0.30390 \;<\; t_{c,U}^2 = \frac{2}{5} = 0.40000 \;<\; t_{c,Sp}^2 = \frac{112 - 8\sqrt{7}}{189} \approx 0.48060.
 \]
-Hence for each $G \in \{O, U, Sp\}$, $P^{(G)}_{4,\theta}$ is real-rooted on $t^2 \in [0, t_{c,G}^2]$ and loses real-rootedness immediately above $t_{c,G}^2$ (where $c_0^{(G)} < 0$), proving~\eqref{eq:dyson4}. At $t = 1$ ($\theta = 0$), $D^{(G)}(1) < 0$ in all three cases (namely $-7168/405$, $-2304/225$, and $-28160/5103$), so $P^{(G)}_{4,0}$ has zero real roots for every $G \in \{O, U, Sp\}$.
+Hence for each $G \in \{O, U, Sp\}$, $P^{(G)}_{4,\theta}$ is real-rooted on $t^2 \in [0, t_{c,G}^2]$ and loses real-rootedness immediately above $t_{c,G}^2$ (where $c_0^{(G)} < 0$), proving~\eqref{eq:dyson4}. At $t = 1$ ($\theta = 0$), $D^{(G)}(1) < 0$ in all three cases (namely $-7168/405$, $-2304/225$, and $-28160/5103$), so $P^{(G)}_{4,0}$ has no real roots for every $G \in \{O, U, Sp\}$.
 \end{proof}
 
 \begin{remark}
-Whether balanced involutions attain the global real-rootedness threshold over all $A, B \in \mathcal{H}_4^{(G)}$ (i.e., $\theta_{c,\mathrm{inv}}^{(G)}(4) = \theta_c^{(G)}(4)$ for $G \in \{O, U\}$) remains open, although extensive numerical sampling over $\mathcal{H}_4^{(U)}$ found no pair beating $\cos^2\theta = 2/5$.
+Whether balanced involutions attain the global real-rootedness threshold over all $A, B \in \mathcal{H}_4^{(G)}$ (i.e., $\theta_{c,\mathrm{inv}}^{(G)}(4) = \theta_c^{(G)}(4)$ for $G \in \{O, U\}$) remains open, although numerical sampling over $\mathcal{H}_4^{(U)}$ (not part of the accompanying script) found no pair with a smaller threshold than $\cos^2\theta = 2/5$.
 \end{remark}
 
 \begin{thebibliography}{10}
 \bibitem{Campbell2022} J.~Campbell, \emph{Commutators in finite free probability, I}, arXiv:2209.00523 (2022).
 \bibitem{CMP2025} J.~Campbell, R.~Morales, and D.~Perales, \emph{Even hypergeometric polynomials and finite free commutators}, SIGMA \textbf{21} (2025), 108, arXiv:2502.00254.
 \bibitem{CollinsSniady2006} B.~Collins and P.~\'Sniady, \emph{Integration with respect to the Haar measure on unitary, orthogonal and symplectic group}, Comm.\ Math.\ Phys.\ \textbf{264} (2006), 773--795.
+\bibitem{DLMF} F.~W.~J. Olver, A.~B. Olde Daalhuis, D.~W. Lozier, B.~I. Schneider, R.~F. Boisvert, C.~W. Clark, B.~R. Miller, B.~V. Saunders, H.~S. Cohl, and M.~A. McClain (eds.), \emph{NIST Digital Library of Mathematical Functions}, Release~1.2.8 of 2026-09-15, \url{https://dlmf.nist.gov/}.
+\bibitem{Forrester2006} P.~J.~Forrester, \emph{Quantum conductance problems and the Jacobi ensemble}, J.\ Phys.\ A: Math.\ Gen.\ \textbf{39} (2006), 6861--6870.
 \bibitem{Forrester2010} P.~J.~Forrester, \emph{Log-Gases and Random Matrices}, Princeton University Press, 2010.
+\bibitem{FrenzenWong1985} C.~L.~Frenzen and R.~Wong, \emph{A uniform asymptotic expansion of the Jacobi polynomials with error bounds}, Canad.\ J.\ Math.\ \textbf{37} (1985), 979--1007.
 \bibitem{GouldenJackson1992} I.~P.~Goulden and D.~M.~Jackson, \emph{Immanants of combinatorial matrices}, J.\ Algebra \textbf{148} (1992), 305--324.
+\bibitem{Halmos1969} P.~R.~Halmos, \emph{Two subspaces}, Trans.\ Amer.\ Math.\ Soc.\ \textbf{144} (1969), 381--389.
+\bibitem{Krawczyk1969} R.~Krawczyk, \emph{Newton-Algorithmen zur Bestimmung von Nullstellen mit Fehlerschranken}, Computing \textbf{4} (1969), 187--201.
+\bibitem{mpmath} The mpmath development team, \emph{mpmath: a Python library for arbitrary-precision floating-point arithmetic}, version~1.3.0, \url{https://mpmath.org/}.
+\bibitem{Moore1977} R.~E.~Moore, \emph{A test for existence of solutions to nonlinear systems}, SIAM J.\ Numer.\ Anal.\ \textbf{14} (1977), 611--615.
 \bibitem{MSS2022} A.~W.~Marcus, D.~A.~Spielman, and N.~Srivastava, \emph{Finite free convolutions of polynomials}, Probab.\ Theory Relat.\ Fields \textbf{182} (2022), 807--848.
 \bibitem{Merris1997} R.~Merris, \emph{Multilinear Algebra}, Gordon and Breach, 1997.
 \bibitem{NicaSpeicher1998} A.~Nica and R.~Speicher, \emph{Commutators of free random variables}, Duke Math.\ J.\ \textbf{92} (1998), 553--592.
+\bibitem{SymPy2017} A.~Meurer et al., \emph{SymPy: symbolic computing in Python}, PeerJ Comput.\ Sci.\ \textbf{3} (2017), e103.
 \bibitem{Szego1975} G.~Szeg\H{o}, \emph{Orthogonal Polynomials}, 4th ed., AMS Colloquium Publications, Vol.~23, 1975.
 \bibitem{Vasilchuk2003} V.~Vasilchuk, \emph{On the asymptotic distribution of the commutator and anticommutator of random matrices}, J.\ Math.\ Phys.\ \textbf{44} (2003), 1882--1908.
 \bibitem{Watson1944} G.~N.~Watson, \emph{A Treatise on the Theory of Bessel Functions}, 2nd ed., Cambridge University Press, 1944.
